@@ -5,16 +5,26 @@ import articles from "@/data/articles";
 
 import getArticleBySlug from "@/lib/articles/getArticleBySlug";
 import getArticles from "@/lib/articles/getArticles";
+import getArticleMetadata from "@/lib/articles/getArticleMetadata";
+import getReadingTime from "@/lib/articles/getReadingTime";
+import getTableOfContents from "@/lib/articles/getTableOfContents";
 
 import ArticleCard from "@/components/cards/ArticleCard";
 import ArticleContent from "@/components/Articles/ArticleContent";
 import ArticleHeader from "@/components/Articles/ArticleHeader";
 import RelatedArticles from "@/components/Articles/RelatedArticles/RelatedArticles";
+import TableOfContents from "@/components/Articles/TableOfContents";
+import ReadingProgressBar from "@/components/Articles/ReadingProgressBar";
+
+export async function generateMetadata({ params }) {
+  const article = getArticleBySlug(articles, params.slug);
+  return getArticleMetadata(article);
+}
 
 export default async function ArticlePage({ params }) {
   const { slug } = await params;
-
   const article = getArticleBySlug(articles, slug);
+  const toc = getTableOfContents(article.blocks);
 
   if (!article) return notFound();
 
@@ -42,58 +52,63 @@ export default async function ArticlePage({ params }) {
   });
 
   return (
-    <article className="container max-w-3xl py-16">
-      <ArticleHeader
-        title={article.title}
-        category={article.category}
-        excerpt={article.excerpt}
-        author={article.author}
-        publishedAt={article.publishedAt}
-        readTime={article.readTime}
-      />
+    <>
+      <ReadingProgressBar />
+      <article className="container max-w-3xl py-16">
+        <ArticleHeader
+          title={article.title}
+          category={article.category}
+          excerpt={article.excerpt}
+          author={article.author}
+          publishedAt={article.publishedAt}
+          readTime={getReadingTime(article.blocks)}
+        />
 
-      <Image
-        src={article.image}
-        alt={article.title}
-        width={1200}
-        height={600}
-        className="mt-10 rounded-lg object-cover"
-      />
+        <TableOfContents items={toc} />
 
-      <ArticleContent blocks={article.blocks} />
+        <Image
+          src={article.image}
+          alt={article.title}
+          width={1200}
+          height={600}
+          className="mt-10 rounded-lg object-cover"
+        />
 
-      {/* RELATED */}
-      <RelatedArticles articles={relatedArticles} />
+        <ArticleContent blocks={article.blocks} />
 
-      {/* BRAND */}
-      {brandArticles.length > 0 && (
-        <section className="mt-20">
-          <h2 className="text-2xl font-semibold mb-6">
-            More from {article.brand}
-          </h2>
+        {/* RELATED */}
+        <RelatedArticles articles={relatedArticles} />
 
-          <div className="grid gap-6 md:grid-cols-3">
-            {brandArticles.map((item) => (
-              <ArticleCard key={item.slug} article={item} />
-            ))}
-          </div>
-        </section>
-      )}
+        {/* BRAND */}
+        {brandArticles.length > 0 && (
+          <section className="mt-20">
+            <h2 className="text-2xl font-semibold mb-6">
+              More from {article.brand}
+            </h2>
 
-      {/* CATEGORY */}
-      {categoryArticles.length > 0 && (
-        <section className="mt-20">
-          <h2 className="text-2xl font-semibold mb-6">
-            More in {article.category}
-          </h2>
+            <div className="grid gap-6 md:grid-cols-3">
+              {brandArticles.map((item) => (
+                <ArticleCard key={item.slug} article={item} />
+              ))}
+            </div>
+          </section>
+        )}
 
-          <div className="grid gap-6 md:grid-cols-3">
-            {categoryArticles.map((item) => (
-              <ArticleCard key={item.slug} article={item} />
-            ))}
-          </div>
-        </section>
-      )}
-    </article>
+        {/* CATEGORY */}
+        {categoryArticles.length > 0 && (
+          <section className="mt-20">
+            <h2 className="text-2xl font-semibold mb-6">
+              More in {article.category}
+            </h2>
+
+            <div className="grid gap-6 md:grid-cols-3">
+              {categoryArticles.map((item) => (
+                <ArticleCard key={item.slug} article={item} />
+              ))}
+            </div>
+          </section>
+        )}
+      </article>
+    </>
   );
 }

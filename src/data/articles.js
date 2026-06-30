@@ -35,6 +35,11 @@ const articles = [
         type: "paragraph",
         text: "Seiko has built a reputation...",
       },
+      {
+        type: "callout",
+        variant: "tip",
+        text: "Automatic watches should be worn regularly to keep accurate time.",
+      },
     ],
   },
   {

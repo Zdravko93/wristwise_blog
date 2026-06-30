@@ -6,10 +6,15 @@ export default function ArticleContent({ blocks }) {
       {blocks.map((block, index) => {
         switch (block.type) {
           case "heading":
+            const id = block.text
+              .toLowerCase()
+              .replace(/\s+/g, "-")
+              .replace(/[^\w-]/g, "");
+
             return (
               <h2
-                key={index}
-                className="mt-10 text-2xl font-semibold text-gray-900"
+                id={id}
+                className="mt-10 text-2xl font-semibold text-gray-900 scroll-mt-24"
               >
                 {block.text}
               </h2>
@@ -40,6 +45,20 @@ export default function ArticleContent({ blocks }) {
               </figure>
             );
 
+          case "callout":
+            const styles = {
+              tip: "border-green-200 bg-green-50",
+              warning: "border-red-200 bg-red-50",
+              info: "border-blue-200 bg-blue-50",
+            };
+            return (
+              <div
+                key={index}
+                className={`my-8 rounded-lg border p-5 ${styles[block.variant] || styles.info}`}
+              >
+                <p className="text-gray-800">{block.text}</p>
+              </div>
+            );
           default:
             return null;
         }
