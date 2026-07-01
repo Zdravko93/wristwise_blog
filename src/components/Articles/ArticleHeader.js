@@ -25,7 +25,7 @@ export default function ArticleHeader({
       <p className="mt-4 text-xl leading-8 text-gray-600">{excerpt}</p>
 
       <div className="mt-6 flex flex-wrap items-center gap-3 text-sm text-gray-500">
-        <span>{author}</span>
+        <span>{typeof author === "object" ? author?.name : author}</span>
 
         <span>•</span>
 

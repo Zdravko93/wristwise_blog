@@ -38,7 +38,33 @@ const articles = [
       {
         type: "callout",
         variant: "tip",
-        text: "Automatic watches should be worn regularly to keep accurate time.",
+        title: "Buying Tip",
+        text: "Buy from an authorized dealer.",
+      },
+      {
+        type: "quote",
+        text: "The best watch is the one you'll actually wear.",
+        author: "Unknown",
+      },
+      {
+        type: "list",
+        ordered: false,
+        items: [
+          "Reliable automatic movement",
+          "Excellent value for money",
+          "Huge variety of styles",
+          "Easy to service",
+        ],
+      },
+      {
+        type: "table",
+        headers: ["Model", "Movement", "Price"],
+        rows: [
+          ["Seiko 5", "4R36", "$300"],
+          ["Orient Kamasu", "F6922", "$330"],
+          ["Citizen Tsuyosa", "8210", "$450"],
+          ["Tissot PRX", "Powermatic 80", "$650"],
+        ],
       },
     ],
   },
@@ -49,7 +75,9 @@ const articles = [
     image: "/articles/seiko-5.webp",
     category: "Reviews",
     brand: "Seiko",
-    author: "Wristwise Editorial",
+    author: {
+      name: "Wristwise Editorial",
+    },
     publishedAt: "2026-06-27",
     readTime: "5 min read",
     blocks: [],
