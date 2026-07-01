@@ -9,7 +9,7 @@ export default function CalloutBlock({ block }) {
 
   return (
     <div
-      className={`my-8 rounded-lg border p-5 ${styles[variant] || styles.info}`}
+      className={`my-10 rounded-xl border p-6 ${styles[variant] || styles.info}`}
     >
       {title && <h3 className="mb-2 font-semibold text-gray-800">{title}</h3>}
 

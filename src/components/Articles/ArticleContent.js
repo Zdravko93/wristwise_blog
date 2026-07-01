@@ -1,3 +1,5 @@
+// import Image from "next/image";
+
 import HeadingBlock from "./Blocks/HeadingBlock";
 import ParagraphBlock from "./Blocks/ParagraphBlock";
 import ImageBlock from "./Blocks/ImageBlock";
@@ -18,18 +20,15 @@ const components = {
 
 export default function ArticleContent({ blocks }) {
   return (
-    <div className="prose prose-lg max-w-none">
+    <div className="prose prose-lg max-w-none prose-gray leading-relaxed">
       {blocks.map((block, index) => {
         if (!block || !block.type) return null;
-
         const Component = components[block.type];
         if (!Component) return null;
-
         return <Component key={index} block={block} />;
       })}
     </div>
   );
-
   // return (
   //   <div className="prose prose-lg max-w-none">
   //     {blocks.map((block, index) => {
@@ -41,6 +40,7 @@ export default function ArticleContent({ blocks }) {
   //             .replace(/[^\w-]/g, "");
   //           return (
   //             <h2
+  //               key={index}
   //               id={id}
   //               className="mt-10 text-2xl font-semibold text-gray-900 scroll-mt-24"
   //             >

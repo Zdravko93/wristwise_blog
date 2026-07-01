@@ -4,10 +4,12 @@ export default function RelatedArticles({ articles }) {
   if (!articles.length) return null;
 
   return (
-    <section className="mt-20 border-t pt-10">
-      <h3 className="text-2xl font-semibold mb-6">Related Articles</h3>
+    <section className="mt-20 border-t pt-12">
+      <h2 className="text-2xl font-semibold mb-8 tracking-tight text-gray-900">
+        Related Articles
+      </h2>
 
-      <div className="grid gap-6 md:grid-cols-3">
+      <div className="grid gap-8 md:grid-cols-3">
         {articles.map((article) => (
           <ArticleCard key={article.id} article={article} />
         ))}

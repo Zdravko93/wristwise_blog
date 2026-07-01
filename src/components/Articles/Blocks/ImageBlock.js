@@ -6,13 +6,13 @@ export default function ImageBlock({ block }) {
   if (!src) return null;
 
   return (
-    <figure className="my-12">
+    <figure className="my-14">
       <Image
         src={src}
         alt={alt || "Article image"}
         width={1200}
         height={800}
-        className="rounded-lg object-cover"
+        className="rounded-lg object-cover shadow-sm"
       />
 
       {caption && (

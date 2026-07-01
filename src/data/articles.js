@@ -69,7 +69,77 @@ const articles = [
     ],
   },
   {
-    id: 2,
+    id: 999,
+    featured: true,
+    title: "Why Automatic Watches Still Matter in 2026",
+    slug: "why-automatic-watches-still-matter-2026",
+    excerpt:
+      "A deep look at why mechanical watches still dominate enthusiast culture.",
+    image: "/articles/flagship-cover.jpg",
+    category: "Editorial",
+    author: "Wristwise Editorial",
+    publishedAt: "2026-07-01",
+    readTime: "10 min read",
+    blocks: [
+      {
+        type: "heading",
+        text: "Introduction",
+      },
+
+      {
+        type: "paragraph",
+        text: "Automatic watches are no longer the most practical timekeeping tools — but they remain some of the most meaningful.",
+      },
+
+      {
+        type: "image",
+        src: "/articles/seiko-5.webp",
+        alt: "Automatic watch close-up",
+        caption: "Mechanical craftsmanship is still alive and well.",
+      },
+
+      {
+        type: "callout",
+        variant: "tip",
+        title: "Key Insight",
+        text: "You don’t buy an automatic watch for accuracy — you buy it for experience.",
+      },
+
+      {
+        type: "quote",
+        text: "A watch is the only piece of jewelry many men wear.",
+        author: "Unknown",
+      },
+
+      {
+        type: "list",
+        ordered: false,
+        items: [
+          "Mechanical craftsmanship",
+          "No battery required",
+          "Long-term collectibility",
+          "Emotional value over utility",
+        ],
+      },
+
+      {
+        type: "table",
+        headers: ["Type", "Accuracy", "Maintenance", "Experience"],
+        rows: [
+          ["Quartz", "Very high", "Low", "Practical"],
+          ["Automatic", "Moderate", "Medium", "Emotional"],
+          ["Smartwatch", "High", "High", "Functional"],
+        ],
+      },
+
+      {
+        type: "paragraph",
+        text: "In the end, automatic watches survive not because they are efficient — but because they are human.",
+      },
+    ],
+  },
+  {
+    id: 3,
     title: "Seiko 5 Review",
     slug: "seiko-5-review",
     image: "/articles/seiko-5.webp",
@@ -83,7 +153,7 @@ const articles = [
     blocks: [],
   },
   {
-    id: 3,
+    id: 4,
 
     title: "Quartz vs Automatic",
     slug: "quartz-vs-automatic",

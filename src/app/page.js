@@ -8,6 +8,7 @@ import FeaturedArticlesSection from "@/components/Articles/FeaturedArticlesSecti
 import PopularBrandsSection from "@/components/Articles/PopularBrandsSection/PopularBrandsSection";
 import LatestArticlesSection from "@/components/Articles/LatestArticlesSection/LatestArticlesSection";
 import NewsletterSection from "@/components/NewsletterSection/NewsletterSection";
+import Footer from "@/components/Footer/Footer";
 
 export default function Home() {
   return (
@@ -21,6 +22,7 @@ export default function Home() {
       <LatestArticlesSection articles={articles} />
       <SectionSpacer size="lg" />
       <NewsletterSection />
+      <Footer />
     </>
   );
 }

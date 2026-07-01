@@ -54,7 +54,7 @@ export default async function ArticlePage({ params }) {
   return (
     <>
       <ReadingProgressBar />
-      <article className="container max-w-3xl py-16">
+      <article className="container mx-auto max-w-3xl px-4 py-14">
         <ArticleHeader
           title={article.title}
           category={article.category}
@@ -64,7 +64,9 @@ export default async function ArticlePage({ params }) {
           readTime={getReadingTime(article.blocks)}
         />
 
-        <TableOfContents items={toc} />
+        <div className="sticky top-18">
+          <TableOfContents items={toc} />
+        </div>
 
         <Image
           src={article.image}
