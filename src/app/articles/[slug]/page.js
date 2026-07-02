@@ -3,6 +3,8 @@ import Image from "next/image";
 
 import articles from "@/data/articles";
 
+import siteConfig from "@/config/site";
+
 import getArticleBySlug from "@/lib/articles/getArticleBySlug";
 import getArticles from "@/lib/articles/getArticles";
 import getArticleMetadata from "@/lib/articles/getArticleMetadata";
@@ -15,6 +17,9 @@ import ArticleHeader from "@/components/Articles/ArticleHeader";
 import RelatedArticles from "@/components/Articles/RelatedArticles/RelatedArticles";
 import TableOfContents from "@/components/Articles/TableOfContents";
 import ReadingProgressBar from "@/components/Articles/ReadingProgressBar";
+import ArticleStructuredData from "@/components/SEO/ArticleStructureData";
+
+import BreadcrumbStructuredData from "@/components/SEO/BreadcrumbStructuredData";
 
 export async function generateMetadata({ params }) {
   const article = getArticleBySlug(articles, params.slug);
@@ -53,7 +58,12 @@ export default async function ArticlePage({ params }) {
 
   return (
     <>
+      <ArticleStructuredData article={article} siteConfig={siteConfig} />
+
+      <BreadcrumbStructuredData article={article} />
+
       <ReadingProgressBar />
+
       <article className="container mx-auto max-w-3xl px-4 py-14">
         <ArticleHeader
           title={article.title}
