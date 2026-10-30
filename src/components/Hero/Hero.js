@@ -11,7 +11,7 @@ export default function Hero() {
         {/* LEFT SIDE - TEXT */}
         <div>
           {/* Brand */}
-          <p className="text-sm tracking-[0.3em] uppercase text-zinc-400 mb-4">
+          <p className="text-sm tracking-[0.3em] uppercase text-orange-200 mb-4">
             Wristwise
           </p>
 
@@ -31,7 +31,7 @@ export default function Hero() {
           <div className="mt-8 flex gap-4">
             <Link
               href="/guides"
-              className="inline-flex items-center px-6 py-3 rounded-full bg-white text-black font-medium hover:bg-zinc-200 transition"
+              className="inline-flex items-center px-6 py-3 rounded-full bg-orange-200 text-black font-medium hover:bg-orange-300 transition"
             >
               Explore Guides
             </Link>

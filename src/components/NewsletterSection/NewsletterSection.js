@@ -17,9 +17,24 @@ export default function NewsletterSection() {
           </header>
 
           <ul className="mt-10 flex flex-col gap-3 text-zinc-300 md:flex-row md:justify-center md:gap-8">
-            <li>✓ Honest reviews</li>
-            <li>✓ Buying guides</li>
-            <li>✓ No spam</li>
+            <li>
+              <span className="mr-2 text-orange-200" aria-hidden="true">
+                ✓
+              </span>
+              Honest reviews
+            </li>
+            <li>
+              <span className="mr-2 text-orange-200" aria-hidden="true">
+                ✓
+              </span>
+              Buying guides
+            </li>
+            <li>
+              <span className="mr-2 text-orange-200" aria-hidden="true">
+                ✓
+              </span>
+              No spam
+            </li>
           </ul>
 
           <div className="mt-10">

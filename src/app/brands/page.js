@@ -5,8 +5,8 @@ import BrandCard from "@/components/cards/BrandCard";
 export default function BrandsPage() {
   return (
     <section className="container py-16">
-      <header className="mb-10">
-        <h1 className="text-4xl font-semibold">Watch Brands</h1>
+      <header className="mt-20 mb-10">
+        <h1 className="text-4xl font-semibold text-orange-200">Watch Brands</h1>
 
         <p className="mt-3 text-zinc-400 max-w-2xl">
           Browse the manufacturers we cover, from affordable everyday watches to

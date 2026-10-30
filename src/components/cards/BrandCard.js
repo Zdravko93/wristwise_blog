@@ -29,7 +29,7 @@ export default function BrandCard({ brand }) {
           {brand.summary}
         </p>
 
-        <span className="inline-block mt-3 text-xs text-white/70 group-hover:text-white transition">
+        <span className="inline-block mt-3 text-xs text-orange-200 group-hover:text-orange-100 transition">
           Explore →
         </span>
       </div>

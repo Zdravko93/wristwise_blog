@@ -12,7 +12,7 @@ export default function ArticleCard({ article }) {
       <div className="relative aspect-video overflow-hidden">
         <Image
           src={article.image}
-          alt={article.title}
+          alt={article.alt ?? ""}
           fill
           className="object-cover transition-transform duration-500 group-hover:scale-105"
         />
@@ -21,7 +21,7 @@ export default function ArticleCard({ article }) {
       {/* CONTENT */}
       <div className="p-4">
         {/* CATEGORY */}
-        <p className="text-[10px] uppercase tracking-widest text-zinc-500">
+        <p className="text-[10px] uppercase tracking-widest text-orange-200">
           {article.category}
         </p>
 

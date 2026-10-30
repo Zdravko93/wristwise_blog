@@ -24,7 +24,7 @@ export default function NewsletterForm() {
           placeholder:text-zinc-500
           outline-none
           transition
-          focus:border-white
+          focus:border-orange-200
         "
       />
 
@@ -32,14 +32,14 @@ export default function NewsletterForm() {
         type="submit"
         className="
           rounded-xl
-          bg-white
+          bg-orange-200
           px-8
           py-4
           font-medium
           cursor-pointer
           text-black
           transition
-          hover:bg-zinc-200
+          hover:bg-orange-300
         "
       >
         Subscribe
