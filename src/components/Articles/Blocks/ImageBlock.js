@@ -9,10 +9,11 @@ export default function ImageBlock({ block }) {
     <figure className="my-14">
       <Image
         src={src}
-        alt={alt || "Article image"}
+        alt={alt ?? ""}
         width={1200}
-        height={800}
-        className="rounded-lg object-cover shadow-sm"
+        height={900}
+        sizes="(max-width: 768px) 100vw, 800px"
+        className="mx-auto h-auto max-h-[480px] w-full max-w-[800px] rounded-lg object-cover"
       />
 
       {caption && (

@@ -1,15 +1,17 @@
 export default function TableBlock({ block }) {
   const { headers, rows } = block;
 
+  if (!headers || !rows) return null;
+
   return (
-    <div className="my-10 overflow-x-auto">
-      <table className="min-w-full border border-gray-200 rounded-lg overflow-hidden">
-        <thead className="bg-gray-100">
+    <div className="mt-4 mb-24 overflow-x-auto">
+      <table className="min-w-full overflow-hidden rounded-lg border border-neutral-700 bg-neutral-900">
+        <thead className="bg-neutral-800">
           <tr>
             {headers.map((header, index) => (
               <th
                 key={index}
-                className="px-4 py-3 text-left text-sm font-semibold text-gray-700"
+                className="px-4 py-3 text-left text-sm font-semibold text-neutral-100"
               >
                 {header}
               </th>
@@ -21,10 +23,13 @@ export default function TableBlock({ block }) {
           {rows.map((row, rowIndex) => (
             <tr
               key={rowIndex}
-              className="border-t border-gray-200 even:bg-gray-50"
+              className="border-t border-neutral-700 even:bg-neutral-800/50"
             >
               {row.map((cell, cellIndex) => (
-                <td key={cellIndex} className="px-4 py-3 text-gray-700">
+                <td
+                  key={cellIndex}
+                  className="px-4 py-3 text-sm text-neutral-300"
+                >
                   {cell}
                 </td>
               ))}
