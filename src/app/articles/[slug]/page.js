@@ -9,16 +9,14 @@ import getArticleBySlug from "@/lib/articles/getArticleBySlug";
 import getArticles from "@/lib/articles/getArticles";
 import getArticleMetadata from "@/lib/articles/getArticleMetadata";
 import getReadingTime from "@/lib/articles/getReadingTime";
-import getTableOfContents from "@/lib/articles/getTableOfContents";
 
 import ArticleCard from "@/components/cards/ArticleCard";
 import ArticleContent from "@/components/Articles/ArticleContent";
 import ArticleHeader from "@/components/Articles/ArticleHeader";
 import RelatedArticles from "@/components/Articles/RelatedArticles/RelatedArticles";
-import TableOfContents from "@/components/Articles/TableOfContents";
 import ReadingProgressBar from "@/components/Articles/ReadingProgressBar";
+// SEO
 import ArticleStructuredData from "@/components/SEO/ArticleStructureData";
-
 import BreadcrumbStructuredData from "@/components/SEO/BreadcrumbStructuredData";
 
 export async function generateMetadata({ params }) {
@@ -28,8 +26,8 @@ export async function generateMetadata({ params }) {
 
 export default async function ArticlePage({ params }) {
   const { slug } = await params;
+
   const article = getArticleBySlug(articles, slug);
-  const toc = getTableOfContents(article.blocks);
 
   if (!article) return notFound();
 
@@ -74,16 +72,12 @@ export default async function ArticlePage({ params }) {
           readTime={getReadingTime(article.blocks)}
         />
 
-        <div className="sticky top-18">
-          <TableOfContents items={toc} />
-        </div>
-
         <Image
           src={article.image}
-          alt={article.title}
+          alt={article.alt}
           width={1200}
           height={600}
-          className="mt-10 rounded-lg object-cover"
+          className="mt-10 mx-auto w-full max-w-2xl rounded-lg object-cover"
         />
 
         <ArticleContent blocks={article.blocks} />
@@ -94,7 +88,7 @@ export default async function ArticlePage({ params }) {
         {/* BRAND */}
         {brandArticles.length > 0 && (
           <section className="mt-20">
-            <h2 className="text-2xl font-semibold mb-6">
+            <h2 className="text-2xl font-semibold mb-6 text-orange-200">
               More from {article.brand}
             </h2>
 
@@ -109,7 +103,7 @@ export default async function ArticlePage({ params }) {
         {/* CATEGORY */}
         {categoryArticles.length > 0 && (
           <section className="mt-20">
-            <h2 className="text-2xl font-semibold mb-6">
+            <h2 className="text-2xl font-semibold mb-6 text-orange-200">
               More in {article.category}
             </h2>
 

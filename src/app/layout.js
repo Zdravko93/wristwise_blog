@@ -5,13 +5,9 @@ import NavBar from "@/components/Navigation/NavBar";
 import Footer from "@/components/Footer/Footer";
 
 import siteConfig from "@/config/site";
-import OrganizationStructuredData from "@/components/SEO/OrganizationStructuredData";
+import OrganizationStructureData from "@/components/SEO/OrganizationStructureData";
 
 const geistSans = Geist({
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
@@ -62,7 +58,7 @@ export default function RootLayout({ children }) {
       <body
         className={`${geistSans.className} min-h-full flex flex-col antialiased`}
       >
-        <OrganizationStructuredData />
+        <OrganizationStructureData />
 
         <NavBar />
 
