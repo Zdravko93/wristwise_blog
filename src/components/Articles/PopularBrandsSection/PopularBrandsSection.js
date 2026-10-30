@@ -9,7 +9,7 @@ export default function PopularBrandsSection({ brands = [] }) {
     <section className="py-16">
       <div className="container">
         <header className="mb-10">
-          <h2 className="text-3xl md:text-4xl font-semibold mb-3">
+          <h2 className="text-3xl md:text-4xl font-semibold mb-3 text-orange-200">
             Popular Brands
           </h2>
           <p className="text-zinc-400 text-lg">

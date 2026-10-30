@@ -14,7 +14,9 @@ export default function LatestArticlesSection({ articles = [] }) {
     <section>
       <div className="container">
         <header className="mb-10">
-          <h2 className="text-2xl md:text-3xl mb-4">Latest Articles</h2>
+          <h2 className="text-2xl md:text-3xl mb-4 text-orange-200">
+            Latest Articles
+          </h2>
 
           <p className="text-zinc-400 md:text-lg max-w-2xl">
             Stay up to date with our newest reviews, buying guides and watch

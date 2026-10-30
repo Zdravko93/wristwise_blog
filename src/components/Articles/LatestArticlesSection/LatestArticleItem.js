@@ -21,7 +21,7 @@ export default function LatestArticleItem({ article }) {
       {/* CONTENT */}
 
       <div className="flex flex-col justify-center p-6">
-        <p className="text-xs uppercase tracking-widest text-zinc-500">
+        <p className="text-xs uppercase tracking-widest text-orange-200">
           {article.category}
         </p>
 

@@ -18,7 +18,7 @@ export default function ArticleHeader({
         {category}
       </span>
 
-      <h1 className="mt-4 text-4xl font-bold leading-tight text-gray-900">
+      <h1 className="mt-4 text-4xl font-bold leading-tight text-gray-100">
         {title}
       </h1>
 

@@ -5,7 +5,7 @@ export default function RelatedArticles({ articles }) {
 
   return (
     <section className="mt-20 border-t pt-12">
-      <h2 className="text-2xl font-semibold mb-8 tracking-tight text-gray-900">
+      <h2 className="text-2xl font-semibold mb-8 tracking-tight text-orange-200">
         Related Articles
       </h2>
 

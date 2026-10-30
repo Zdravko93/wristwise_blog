@@ -20,7 +20,9 @@ export default function FeaturedArticlesSection({
     <section>
       <div className="container">
         <header className="mb-7">
-          <h2 className="text-3xl md:text-4xl mb-5 font-semibold">{title}</h2>
+          <h2 className="text-3xl md:text-4xl mb-5 font-semibold text-orange-200">
+            {title}
+          </h2>
           <p className="text-lg text-zinc-400">{description}</p>
         </header>
 
