@@ -61,7 +61,13 @@ const quartzVsAutomaticWatches = [
   { type: "heading", level: 2, text: "What Is an Automatic Watch?" },
   {
     type: "paragraph",
-    text: "An automatic watch is powered by a mechanical mainspring that stores energy and releases it gradually to drive the hands. A system of gears and an escapement regulates that energy, allowing the watch to measure time without a conventional battery.",
+    text: "An automatic watch is powered by a mechanical mainspring that stores energy and releases it gradually to drive the hands. A system of gears and an escapement regulates that energy, allowing the watch to measure time without a conventional battery. If you're curious about the mechanics behind it, you can learn more about how an automatic watch works in my detailed guide.",
+    links: [
+      {
+        text: "how an automatic watch works",
+        href: "/articles/how-automatic-watches-work",
+      },
+    ],
   },
   {
     type: "paragraph",
@@ -79,7 +85,13 @@ const quartzVsAutomaticWatches = [
   { type: "heading", level: 3, text: "Accuracy" },
   {
     type: "paragraph",
-    text: "Quartz watches are the clear winner when it comes to everyday accuracy. A typical quartz movement may vary by only seconds per month, while a conventional automatic movement can vary by several seconds per day. If you want a watch that keeps accurate time with minimal adjustment, quartz is usually the better option.",
+    text: "Quartz watches are the clear winner when it comes to everyday accuracy. A typical quartz movement may vary by only seconds per month, while a conventional automatic movement can vary by several seconds per day. If you want a watch that keeps accurate time with minimal adjustment, quartz is usually the better option. For a closer look at mechanical timekeeping, including acceptable daily deviations and what affects accuracy, read my guide to automatic watch accuracy.",
+    links: [
+      {
+        text: "guide to automatic watch accuracy",
+        href: "/articles/automatic-watch-accuracy-guide",
+      },
+    ],
   },
   { type: "heading", level: 3, text: "Price and Maintenance" },
   {
@@ -150,7 +162,13 @@ const quartzVsAutomaticWatches = [
   },
   {
     type: "paragraph",
-    text: "Ultimately, choose the watch that fits your lifestyle and budget. You don't need an expensive automatic to own a great watch, and choosing quartz doesn't mean sacrificing quality. The best timepiece is the one you'll enjoy wearing every day.",
+    text: "Ultimately, choose the watch that fits your lifestyle and budget. You don't need an expensive automatic to own a great watch, and choosing quartz doesn't mean sacrificing quality. The best timepiece is the one you'll enjoy wearing every day. Still, if you appreciate the mechanical side of watchmaking and want to understand why these traditional timepieces continue to attract enthusiasts, I've also explored why automatic watches still matter in 2026.",
+    links: [
+      {
+        text: "why automatic watches still matter in 2026",
+        href: "/articles/why-automatic-watches-still-matter-in-2026",
+      },
+    ],
   },
 ];
 

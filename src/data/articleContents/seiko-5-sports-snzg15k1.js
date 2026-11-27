@@ -33,11 +33,11 @@ const seiko5SportsSNZG15K1 = [
   },
   {
     type: "paragraph",
-    text: "After changing the strap four or five times, I've also learned that the watch can take on a slightly different personality depending on what you put it on. I've tried the original strap, leather straps and, at the moment, a silicone strap. The 22mm lug width gives you plenty of options, which I really like.",
+    text: "After changing the strap four or five times, I've also learned that the watch can take on a slightly different personality depending on what you put it on. I've tried the original strap, leather straps and, at the moment, a silicone strap. The 22mm lug width gives you plenty of options, which I really like. If you're interested in exploring different materials and styles, I've also put together a guide to the best field watch straps.",
     links: [
       {
-        text: "The 22mm lug width gives you plenty of options",
-        href: "/articles/best-straps-for-a-field-watch",
+        text: "guide to the best field watch straps",
+        href: "/articles/best-straps-for-field-watches",
       },
     ],
   },
@@ -73,13 +73,25 @@ const seiko5SportsSNZG15K1 = [
     type: "paragraph",
     text: "Maybe it would stay with me for a while, maybe I'd eventually move on to something else. At the time, I certainly didn't expect that I'd still be wearing it roughly a year and a half later. What I got for my money was a watch with a field-watch-inspired design, a straightforward mechanical movement and plenty of room to make it my own.",
   },
+
+  {
+    type: "paragraph",
+    text: "Another practical feature worth mentioning is its 100-metre water resistance. It's a useful specification for an everyday watch, although the number can be a little misleading if you're unfamiliar with how water-resistance ratings actually work. For anyone wondering whether 100 metres really means you can take a watch that deep underwater, I've explained it in more detail in my guide to watch water resistance.",
+    links: [
+      {
+        text: "guide to watch water resistance",
+        href: "/articles/100m-water-resistance-explained",
+      },
+    ],
+  },
+
   {
     type: "paragraph",
     text: "The 22mm lug width is a big part of that. There are countless strap options available, and changing the strap can genuinely change the personality of the watch. Put it on leather and it feels different. Put it on silicone and it takes on another character. Even though it's still the same watch underneath, it can feel like you're wearing something slightly different. That's something I value more now than I probably did when I bought it.",
   },
   {
     type: "paragraph",
-    text: "At around the €150 price point I paid, I think the SNZG15K1 can be an excellent entry point for someone who wants to experience owning and wearing a mechanical watch without spending a fortune. It's certainly not perfect, and there are things it doesn't give you at this price. But that's exactly what makes it interesting.",
+    text: "At around the $170 (second-hand) price point I paid, I think the SNZG15K1 can be an excellent entry point for someone who wants to experience owning and wearing a mechanical watch without spending a fortune. It's certainly not perfect, and there are things it doesn't give you at this price. But that's exactly what makes it interesting.",
   },
   {
     type: "paragraph",
@@ -216,7 +228,7 @@ const seiko5SportsSNZG15K1 = [
   },
   {
     type: "paragraph",
-    text: "For around the €150 (while the second-hand price I mentioned reflects what you can expect to pay for a used watch, a new one typically costs around $200–250, depending on the retailer and market) price point I paid, it gave me exactly what I was looking for: an automatic watch with a design I genuinely liked, enough personality to keep me interested, and enough versatility to wear it almost every day.",
+    text: "For around the $170 (while the second-hand price I mentioned reflects what you can expect to pay for a used watch, a new one typically costs around $200–250, depending on the retailer and market) price point I paid, it gave me exactly what I was looking for: an automatic watch with a design I genuinely liked, enough personality to keep me interested, and enough versatility to wear it almost every day.",
   },
   {
     type: "paragraph",

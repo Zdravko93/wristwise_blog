@@ -197,12 +197,24 @@ const seiko5Sports = [
 
   {
     type: "paragraph",
-    text: "The collection also offers an accessible introduction to mechanical watch ownership. Models such as the SRPD55, SRPD51, and SRPD63 use the 4R36 automatic movement, combining self-winding operation with manual winding, hacking seconds, and a day-date display.",
+    text: "The collection also offers an accessible introduction to mechanical watch ownership. Models such as the SRPD55, SRPD51, and SRPD63 use the 4R36 automatic movement, combining self-winding operation with manual winding, hacking seconds, and a day-date display. These features represent some practical differences compared with older Seiko automatic movements, such as the 7S36 movement, which lacks manual winding and hacking seconds.",
+    link: [
+      {
+        text: "7S36 movement",
+        href: "/article/seiko-7s36-movement-guide",
+      },
+    ],
   },
 
   {
     type: "paragraph",
-    text: "Practical features are another part of the appeal. The 100-meter water resistance on the models covered here makes them suitable for many everyday situations, while the Hardlex crystal and familiar sports-watch construction are designed for regular use. They are still everyday sports watches rather than professional dive watches, however, and their water-resistance rating should not be confused with a dedicated diving certification.",
+    text: "Practical features are another part of the appeal. The 100-meter water resistance on the models covered here makes them suitable for many everyday situations, including swimming and recreational water activities. However, water-resistance ratings can be a little misleading, and 100 metres doesn't necessarily mean what you might initially expect. If you're unsure what these ratings actually mean, I've explained everything in my guide to watch water resistance. The Hardlex crystal and familiar sports-watch construction are also designed for regular use. These are still everyday sports watches rather than professional dive watches, however, and their water-resistance rating should not be confused with a dedicated diving certification.",
+    links: [
+      {
+        text: "guide to watch water resistance",
+        href: "/articles/100m-water-resistance-explained",
+      },
+    ],
   },
 
   {
@@ -355,7 +367,13 @@ const seiko5Sports = [
 
   {
     type: "paragraph",
-    text: "If you prefer a versatile everyday design, the SRPD55 is a natural starting point. The SRPD51 offers a classic blue alternative, while the SRPD63 suits buyers who want something more distinctive. Rather than trying to cover every reference in the collection, these three models provide a useful introduction to what makes Seiko 5 Sports worth considering.",
+    text: "If you prefer a versatile everyday design, the SRPD55 is a natural starting point. The SRPD51 offers a classic blue alternative, while the SRPD63 suits buyers who want something more distinctive. Rather than trying to cover every reference in the collection, these three models provide a useful introduction to what makes Seiko 5 Sports worth considering.  If you're interested in exploring alternatives from other brands and watch categories, take a look at my guide to the 10 best automatic watches under $500, where I've selected several other models worth considering.",
+    links: [
+      {
+        text: "10 best automatic watches under $500",
+        href: "/articles/best-automatic-watches-under-500",
+      },
+    ],
   },
 ];
 

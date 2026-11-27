@@ -9,7 +9,13 @@ const bestAutomaticWatchesUnder$500 = [
   },
   {
     type: "paragraph",
-    text: "In this guide, I've selected 10 automatic watches under $500, covering a range of styles and use cases. Rather than focusing on a single type of watch, we'll look at what each model does well, where it makes compromises, and who it's best suited for.",
+    text: "In this guide, I've selected 10 automatic watches under $500, covering a range of styles and use cases. Rather than focusing on a single type of watch, we'll look at what each model does well, where it makes compromises, and who it's best suited for. If you're completely new to mechanical watches, you might also want to read my guide to buying your first automatic watch before making a decision.",
+    links: [
+      {
+        text: "guide to buying your first automatic watch",
+        href: "/articles/first-automatic-watch-buying-guide",
+      },
+    ],
   },
   {
     type: "paragraph",
@@ -159,7 +165,13 @@ const bestAutomaticWatchesUnder$500 = [
   },
   {
     type: "paragraph",
-    text: "There are a few compromises, including the Hardlex crystal instead of sapphire and a power reserve that falls short of some competing models. Nevertheless, the SRPD55 remains a compelling option for buyers who want a recognizable sports-watch design, practical features, and an accessible introduction to mechanical timekeeping.",
+    text: "There are a few compromises, including the Hardlex crystal instead of sapphire and a power reserve that falls short of some competing models. Nevertheless, the SRPD55 remains a compelling option for buyers who want a recognizable sports-watch design, practical features, and an accessible introduction to mechanical timekeeping. If you're interested in exploring other models from the same collection, I've also put together a Seiko 5 Sports review that takes a closer look at several alternatives.",
+    links: [
+      {
+        text: "Seiko 5 Sports review",
+        href: "/articles/seiko-5-sports-review",
+      },
+    ],
   },
 
   // ORIENT KAMASU
@@ -344,6 +356,16 @@ const bestAutomaticWatchesUnder$500 = [
   {
     type: "paragraph",
     text: "The main compromises are its relatively basic movement and straightforward design, which may feel less refined than more expensive field watches. The Miyota 8215 is a proven workhorse, but its timekeeping accuracy can vary, and its power reserve is fairly standard for this price range. Nevertheless, the Field Post stands out for combining a lightweight titanium case, sapphire crystal, and substantial water resistance, making it a compelling option for anyone who wants a durable automatic field watch with practical specifications and understated styling.",
+  },
+  {
+    type: "paragraph",
+    text: "Ultimately, choosing an automatic watch isn't necessarily about getting the most technically advanced or practical timepiece for your money. There's also something appealing about owning a mechanical watch and appreciating the engineering behind it. That's one of the reasons automatic watches still matter in 2026, even in a world where quartz watches and smartwatches offer plenty of practical advantages.",
+    links: [
+      {
+        text: "automatic watches still matter in 2026",
+        href: "/articles/why-automatic-watches-still-matter-in-2026",
+      },
+    ],
   },
 ];
 

@@ -31,7 +31,13 @@ const whyAutomaticWatchesStillMatterIn2026 = [
   },
   {
     type: "paragraph",
-    text: "It's a remarkably compact arrangement. Something as familiar as the movement of your arm can help power a mechanism that keeps track of the passing hours. Understanding how it works can change the way you look at a watch: instead of seeing only a dial and a set of hands, you begin to appreciate the mechanism doing its job beneath the surface.",
+    text: "It's a remarkably compact arrangement. Something as familiar as the movement of your arm can help power a mechanism that keeps track of the passing hours. Understanding how it works can change the way you look at a watch: instead of seeing only a dial and a set of hands, you begin to appreciate the mechanism doing its job beneath the surface.  If you'd like a closer look at the components involved, I've also put together a detailed guide explaining how automatic watches work.",
+    links: [
+      {
+        text: "guide explaining how automatic watches work",
+        href: "/articles/how-automatic-watches-work",
+      },
+    ],
   },
   {
     type: "paragraph",
@@ -95,7 +101,17 @@ const whyAutomaticWatchesStillMatterIn2026 = [
   { type: "heading", text: "Automatic vs. Quartz vs. Manual-Wind" },
   {
     type: "paragraph",
-    text: "Not every watch offers the same experience, and understanding the differences helps explain why automatic movements continue to attract enthusiasts. Quartz watches prioritize convenient, accurate timekeeping. Automatic watches use wrist movement to wind a mechanical movement, while manual-wind watches ask the wearer to wind the mainspring by hand.",
+    text: "Not every watch offers the same experience, and understanding the differences helps explain why automatic movements continue to attract enthusiasts. Quartz watches prioritize convenient, accurate timekeeping. Automatic watches use wrist movement to wind a mechanical movement, while manual-wind watches ask the wearer to wind the mainspring by hand. Of course, mechanical watches also differ in how accurately they keep time, which is something worth understanding before choosing one.",
+  },
+  {
+    type: "paragraph",
+    text: "If you're curious about how accurate automatic watches actually are, including typical daily deviations and the factors that affect their timekeeping, take a look at my dedicated accuracy guide.",
+    links: [
+      {
+        text: "dedicated accuracy guide",
+        href: "/articles/automatic-watch-accuracy-guide",
+      },
+    ],
   },
   {
     type: "table",
@@ -145,7 +161,13 @@ const whyAutomaticWatchesStillMatterIn2026 = [
   },
   {
     type: "paragraph",
-    text: "An automatic sits somewhere in between. It retains the mechanical character of a traditional watch while using the movement of your wrist to wind itself. The interesting question isn't which type wins outright. It's which set of compromises you are happiest living with.",
+    text: "An automatic sits somewhere in between. It retains the mechanical character of a traditional watch while using the movement of your wrist to wind itself. The interesting question isn't which type wins outright. It's which set of compromises you are happiest living with. If you're still deciding between the two most common options, I've also written a more detailed comparison of quartz vs automatic watches.",
+    links: [
+      {
+        text: "comparison of quartz vs automatic watches",
+        href: "/articles/quartz-vs-automatic",
+      },
+    ],
   },
 
   { type: "heading", text: "What About Collectibility and Value?" },

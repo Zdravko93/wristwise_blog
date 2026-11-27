@@ -1,12 +1,19 @@
+// Articles
 import seiko5SportsSNZG15K1 from "./articleContents/seiko-5-sports-snzg15k1";
 import seiko5Sports from "./articleContents/seiko-5-sports";
 import whyAutomaticWatchesStillMatterIn2026 from "./articleContents/why-automatic-watches-still-matter-2026";
 import seiko7S36Movement from "./articleContents/seiko7S36Movement";
 import bestAutomaticWatches from "./articleContents/best-automatic-watches-under-$500";
+import howAutomaticWatcheWork from "./articleContents/how-automatic-watches-work";
 import quartzVsAutomaticWatches from "./articleContents/quartz-vs-automatic-watches";
+import automaticWatchAccuracyGuide from "./articleContents/automatic-watch-accuracy-guide";
+import firstAutomaticWatchBuyingGuide from "./articleContents/first-automatic-watch-buying-guide";
+import waterResistanceExplained from "./articleContents/100m-water-resistance-explained";
+import bestFieldWatchStraps from "./articleContents/best-field-watch-straps";
 
+// Articles metadata
 const articles = [
-  // SEIKO 5 SNZG15K1
+  // MY SEIKO 5 SPORTS SNZG15K1 REVIEW
   {
     featured: true,
     id: 1,
@@ -25,9 +32,10 @@ const articles = [
     publishedAt: "2026-08-28",
     blocks: seiko5SportsSNZG15K1,
   },
+
+  // BEST AUTOMATIC WATCHES UNDER $500
   {
     id: 2,
-    featured: true,
     title: "Best Automatic Watches Under $500",
     slug: "best-automatic-watches-under-500",
     excerpt:
@@ -42,10 +50,6 @@ const articles = [
     readTime: "14 min read",
     blocks: bestAutomaticWatches,
   },
-  // RELEVANT INTERNAL LINKS (ARTICLES)
-  // 1. Your First Automatic Watch: What you Should Know Before Buying?
-  // 2. Seiko 5 Sports Models
-  // 3. Individualni Review za sat po izboru (kao na primer Orient Kamasu i jos jedan mogu da uradim - predlog)
 
   // WHY AUTOMATIC WATCHES STILL MATTER IN 2026
   {
@@ -65,7 +69,8 @@ const articles = [
     readTime: "10 min read",
     blocks: whyAutomaticWatchesStillMatterIn2026,
   },
-  // SEIKO 5 SPORTS MODELS
+
+  // SEIKO 5 SPORTS REVIEW
   {
     id: 4,
     title: "Seiko 5 Sports Review",
@@ -84,15 +89,16 @@ const articles = [
     readTime: "5 min read",
     blocks: seiko5Sports,
   },
-  // QUARTZ vs AUTOMATIC
+
+  // QUARTZ VS AUTOMATIC
   {
     id: 5,
-    title: "Quartz vs Automatic Watches: What's the difference",
+    title: "Quartz vs Automatic Watches: What's the Difference",
     slug: "quartz-vs-automatic",
     image: "/articles/quartz-vs-automatic.webp",
-    alt: "Quartz and automatic watches compared, featuring a Tissot open-heart watch and a Victorinox watch",
+    alt: "Automatic mechanical wristwatch and quartz wristwatch displayed side by side",
     excerpt:
-      "Discover how quartz and automatic watches compare in accuracy, maintenance, reliability, and everyday wear - and find out which watch movement best suits your lifestyle.",
+      "Discover the key differences between quartz and automatic watches, comparing accuracy, maintenance, reliability, and everyday performance to find out which watch movement is right for you.",
     category: "Comparisons",
     brand: null,
     author: "Wristwise Editorial",
@@ -100,7 +106,8 @@ const articles = [
     readTime: "6 min read",
     blocks: quartzVsAutomaticWatches,
   },
-  // HOW AUTOMATIC WATCHES WORK
+
+  // HOW DOES AN AUTOMATIC WATCH ACTUALLY WORK
   {
     id: 6,
     title: "How Does an Automatic Watch Actually Work?",
@@ -108,70 +115,80 @@ const articles = [
     excerpt:
       "Discover how automatic watches turn the movement of your wrist into stored energy, and learn what happens inside a mechanical watch.",
     image: "/articles/how-automatic-watches-work.webp",
+    alt: "Close-up of an automatic mechanical watch movement showing the rotor through an exhibition caseback",
     category: "Learn",
     brand: null,
     watchSlug: null,
     author: "Wristwise Editorial",
     publishedAt: "2026-10-22",
     readTime: "8 min read",
-    blocks: [],
+    blocks: howAutomaticWatcheWork,
   },
-  // AUTOMATIC WATCH ACCURACY
+
+  // AUTOMATIC WATCH ACURACY
   {
     id: 7,
     title: "Automatic Watch Accuracy: What's Normal and What's Not?",
     slug: "automatic-watch-accuracy-guide",
     excerpt:
       "Learn how accurate automatic watches really are, what affects their timekeeping, and when a watch might need adjustment or servicing.",
-    image: "/articles/automatic-watch-accuracy.webp",
+    image: "/articles/automatic-watch-accuracy-guide.webp",
+    alt: "Close-up of automatic watch movement gear train components responsible for mechanical timekeeping accuracy",
     category: "Learn",
     brand: null,
     watchSlug: null,
     author: "Wristwise Editorial",
     publishedAt: "2026-10-26",
     readTime: "7 min read",
-    blocks: [],
+    blocks: automaticWatchAccuracyGuide,
   },
-  // WATER RESISTANCE EXPLAINED
+
+  // WATER RESISTANCE
   {
     id: 8,
-    title: "What Does 100 Metres of Water Resistance Really Mean?",
+    title: "What Does 100 Metres of Water Resistance Actually Mean?",
     slug: "100m-water-resistance-explained",
     excerpt:
       "Understand watch water-resistance ratings, what 100 metres actually means, and how to protect your watch around water.",
-    image: "/articles/watch-water-resistance-explained.webp",
+    image: "/articles/watch-water-resistance.webp",
+    alt: "Seiko 5 Sports wristwatch exposed to water droplets to illustrate its water resistance",
     category: "Learn",
     brand: null,
     watchSlug: "seiko-5-sports-snzg15k1",
     author: "Wristwise Editorial",
     publishedAt: "2026-10-30",
     readTime: "6 min read",
-    blocks: [],
+    blocks: waterResistanceExplained,
   },
-  // FIELD WATCH STRAPS
+
+  // BEST FIELD WATCH STRAPS
   {
     id: 9,
-    title: "The Best Straps for a Field Watch",
+    title:
+      "The Best Straps for Field Watches: Materials, Styles and How to Choose",
     slug: "best-straps-for-field-watches",
     excerpt:
       "From durable nylon straps to leather and stainless steel bracelets, discover which field watch strap suits your style and everyday needs.",
     image: "/articles/best-field-watch-straps.webp",
+    alt: "Seiko field watch fitted with a durable nylon NATO strap",
     category: "Buying Guides",
     brand: null,
     watchSlug: "seiko-5-sports-snzg15k1",
     author: "Wristwise Editorial",
     publishedAt: "2026-11-07",
     readTime: "6 min read",
-    blocks: [],
+    blocks: bestFieldWatchStraps,
   },
+
   // SEIKO 7S36 MOVEMENT
   {
     id: 10,
-    title: "The Seiko 7S36 Movement: What You Should Know",
+    title: "The Seiko 7S36 Movement",
     slug: "seiko-7s36-movement-guide",
     excerpt:
-      "A closer look at the Seiko 7S36 automatic movement, its specifications, everyday performance, and the features it lacks compared with newer calibres.",
+      "A closer look at the Seiko 7S36 automatic movement, its specifications, everyday performance, and the practical limitations of its missing manual-winding and hacking features.",
     image: "/articles/seiko-7s36-movement.webp",
+    alt: "Seiko 7S36 automatic watch movement visible through an exhibition caseback",
     category: "Reviews",
     brand: "Seiko",
     watchSlug: "seiko-5-sports-snzg15k1",
@@ -180,6 +197,7 @@ const articles = [
     readTime: "7 min read",
     blocks: seiko7S36Movement,
   },
+
   // FIRST AUTOMATIC WATCH BUYING GUIDE
   {
     id: 11,
@@ -188,13 +206,14 @@ const articles = [
     excerpt:
       "Everything beginners should consider before buying their first automatic watch, from movement types and accuracy to maintenance, sizing, and budget.",
     image: "/articles/first-automatic-watch-buying-guide.webp",
+    alt: "Automatic wristwatch presented in a watch box, suitable as a first mechanical watch",
     category: "Buying Guides",
     brand: null,
     watchSlug: null,
     author: "Wristwise Editorial",
     publishedAt: "2026-11-15",
     readTime: "9 min read",
-    blocks: [],
+    blocks: firstAutomaticWatchBuyingGuide,
   },
 ];
 
