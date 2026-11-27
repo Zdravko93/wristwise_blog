@@ -7,7 +7,7 @@ import classes from "./NavBar.module.css";
 
 export default function NavBar() {
   return (
-    <nav className={classes.navbar}>
+    <nav aria-label="Main navigation" className={classes.navbar}>
       <div className="container">
         <DesktopNav items={navigation} />
         <MobileNav items={navigation} />

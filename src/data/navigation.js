@@ -9,17 +9,16 @@ const navigation = [
     href: "/buying-guides",
 
     items: [
-      { title: "Under $100", slug: "under-100" },
-      { title: "Under $200", slug: "under-200" },
+      // By Budget
+      // { title: "Under $200", slug: "under-200" },
+      // { title: "Under $300", slug: "under-300" },
       { title: "Under $500", slug: "under-500" },
+
+      // By Style & Purpose
       { title: "First Automatic Watch", slug: "first-automatic-watch" },
       { title: "Dress Watches", slug: "dress-watches" },
       { title: "Dive Watches", slug: "dive-watches" },
-
-      {
-        title: "View All Buying Guides",
-        href: "/buying-guides",
-      },
+      { title: "Field Watches", slug: "field-watches" },
     ],
   },
 
@@ -33,11 +32,6 @@ const navigation = [
       { title: "Citizen", slug: "citizen" },
       { title: "Orient", slug: "orient" },
       { title: "Timex", slug: "timex" },
-
-      {
-        title: "View All Brands",
-        href: "/brands",
-      },
     ],
   },
 
@@ -50,11 +44,6 @@ const navigation = [
       { title: "Quartz vs Automatic", slug: "quartz-vs-automatic" },
       { title: "Orient vs Seiko", slug: "orient-vs-seiko" },
       { title: "Automatic vs Solar", slug: "automatic-vs-solar" },
-
-      {
-        title: "View All Comparisons",
-        href: "/comparisons",
-      },
     ],
   },
 
@@ -69,11 +58,6 @@ const navigation = [
       { title: "Lug Width Guide", slug: "lug-width-guide" },
       { title: "Watch Sizes", slug: "watch-sizes" },
       { title: "Watch Terminology", slug: "watch-terminology" },
-
-      {
-        title: "View All Learn Articles",
-        href: "/learn",
-      },
     ],
   },
   {

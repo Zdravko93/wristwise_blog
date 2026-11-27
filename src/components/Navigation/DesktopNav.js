@@ -1,4 +1,4 @@
-import Link from "next/link";
+import ActiveNavLink from "./ActiveNavLink";
 import SubMenu from "./SubMenu";
 import classes from "./NavBar.module.css";
 
@@ -7,7 +7,9 @@ export default function DesktopNav({ items }) {
     <ul className={`${classes.navList} ${classes.desktopNav}`}>
       {items.map((item) => (
         <li key={item.title} className={classes.navItem}>
-          <Link href={item.href}>{item.title}</Link>
+          <ActiveNavLink href={item.href} className={classes.primaryLink}>
+            {item.title}
+          </ActiveNavLink>
 
           {item.items && (
             <SubMenu
