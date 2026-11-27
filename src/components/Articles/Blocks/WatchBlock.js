@@ -17,7 +17,7 @@ export default function WatchBlock({ block }) {
 
   return (
     <section className="my-16">
-      <Heading className="mb-6 text-2xl font-semibold text-neutral-100 tracking-tight">
+      <Heading className="mb-6 text-2xl font-semibold text-orange-200 tracking-tight">
         {name}
       </Heading>
 
@@ -53,7 +53,7 @@ export default function WatchBlock({ block }) {
                     index % 2 === 0 ? "bg-neutral-900" : "bg-neutral-800/50"
                   }`}
                 >
-                  <th className="w-1/2 px-4 py-3 text-left text-sm font-semibold text-neutral-100">
+                  <th className="w-1/2 px-4 py-3 text-left text-sm font-semibold text-orange-200">
                     {formatSpecLabel(key)}
                   </th>
 

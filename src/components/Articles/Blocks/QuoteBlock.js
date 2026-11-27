@@ -4,8 +4,8 @@ export default function QuoteBlock({ block }) {
   if (!text) return null;
 
   return (
-    <figure className="my-10 border-l-4 border-neutral-600 pl-6">
-      <blockquote className="text-xl italic text-neutral-100">
+    <figure className="my-10 border-l-4 border-orange-400/70 pl-6">
+      <blockquote className="text-xl italic text-orange-100">
         <p>{`"${text}"`}</p>
       </blockquote>
 

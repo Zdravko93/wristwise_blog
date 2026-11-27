@@ -29,7 +29,7 @@ export default function ParagraphBlock({ block }) {
       <a
         key={`${link.href}-${index}`}
         href={link.href}
-        className="text-sky-400 underline decoration-sky-400/40 underline-offset-4 transition-colors hover:text-sky-300 hover:decoration-sky-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky-400"
+        className="text-orange-300 underline decoration-orange-400/30 underline-offset-4 transition-colors hover:text-orange-200 hover:decoration-orange-200 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-orange-400"
       >
         {link.text}
       </a>,

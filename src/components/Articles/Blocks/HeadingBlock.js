@@ -11,12 +11,12 @@ export default function HeadingBlock({ block }) {
   const Heading = `h${level}`;
 
   const headingStyles = {
-    1: "mt-10 scroll-mt-28 text-4xl font-bold tracking-tight",
-    2: "mt-10 scroll-mt-28 text-3xl font-semibold tracking-tight",
-    3: "mt-8 scroll-mt-28 text-2xl font-semibold tracking-tight",
-    4: "mt-6 scroll-mt-28 text-xl font-semibold tracking-tight",
-    5: "mt-5 scroll-mt-28 text-lg font-semibold tracking-tight",
-    6: "mt-4 scroll-mt-28 text-base font-semibold tracking-tight",
+    1: "mt-10 scroll-mt-28 text-4xl font-bold tracking-tight text-neutral-50",
+    2: "mt-10 scroll-mt-28 text-3xl font-semibold tracking-tight text-orange-200",
+    3: "mt-8 scroll-mt-28 text-2xl font-semibold tracking-tight text-neutral-100",
+    4: "mt-6 scroll-mt-28 text-xl font-semibold tracking-tight text-neutral-200",
+    5: "mt-5 scroll-mt-28 text-lg font-semibold tracking-tight text-neutral-200",
+    6: "mt-4 scroll-mt-28 text-base font-semibold tracking-tight text-neutral-300",
   };
 
   return (

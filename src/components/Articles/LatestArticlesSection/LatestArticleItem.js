@@ -5,14 +5,15 @@ export default function LatestArticleItem({ article }) {
   return (
     <Link
       href={`/articles/${article.slug}`}
-      className="group flex flex-col md:flex-row gap-6 rounded-2xl border border-zinc-800 bg-zinc-950 overflow-hidden transition hover:border-zinc-700"
+      className="group flex flex-col h-full rounded-2xl border border-zinc-800 bg-zinc-950 overflow-hidden transition hover:border-zinc-700"
     >
       {/* IMAGE */}
 
-      <div className="relative w-full md:w-72 aspect-video shrink-0 overflow-hidden">
+      <div className="relative w-full aspect-video shrink-0 overflow-hidden bg-zinc-900">
         <Image
           src={article.image}
           alt={article.title}
+          sizes="(max-width: 767px) 100vw, 50vw"
           fill
           className="object-cover transition duration-500 group-hover:scale-105"
         />
@@ -20,7 +21,7 @@ export default function LatestArticleItem({ article }) {
 
       {/* CONTENT */}
 
-      <div className="flex flex-col justify-center p-6">
+      <div className="flex flex-col flex-1 p-5 md:p-6">
         <p className="text-xs uppercase tracking-widest text-orange-200">
           {article.category}
         </p>
@@ -31,18 +32,18 @@ export default function LatestArticleItem({ article }) {
 
         <p className="mt-3 text-zinc-400 leading-relaxed">{article.excerpt}</p>
 
-        <div className="mt-5 flex items-center gap-4 text-sm text-zinc-500">
-          <span>{article.readTime}</span>
+        <div className="mt-auto pt-5">
+          <div className="flex items-center gap-4 text-sm text-zinc-500">
+            <span>{article.readTime}</span>
+            <span>•</span>
+            <span>{article.publishedAt}</span>
+          </div>
 
-          <span>•</span>
-
-          <span>{article.publishedAt}</span>
+          <span className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-white">
+            Read article
+            <span className="transition group-hover:translate-x-1">&rarr;</span>
+          </span>
         </div>
-
-        <span className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-white">
-          Read article
-          <span className="transition group-hover:translate-x-1">→</span>
-        </span>
       </div>
     </Link>
   );

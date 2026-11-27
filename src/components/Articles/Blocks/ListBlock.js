@@ -8,7 +8,7 @@ export default function ListBlock({ block }) {
 
   return (
     <List
-      className={`my-6 pl-6 text-lg text-neutral-300 ${
+      className={`my-6 pl-6 text-lg leading-8 text-neutral-300 marker:text-orange-400 ${
         ordered ? "list-decimal" : "list-disc"
       }`}
     >

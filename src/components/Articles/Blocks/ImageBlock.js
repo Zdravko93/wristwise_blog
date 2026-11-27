@@ -17,7 +17,7 @@ export default function ImageBlock({ block }) {
       />
 
       {caption && (
-        <figcaption className="mt-3 text-sm italic text-gray-500">
+        <figcaption className="mt-3 text-sm italic text-neutral-500">
           {caption}
         </figcaption>
       )}

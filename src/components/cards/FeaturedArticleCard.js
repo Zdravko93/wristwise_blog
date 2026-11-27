@@ -13,6 +13,7 @@ export default function FeaturedArticleCard({ article }) {
           src={article.image}
           alt={article.title}
           fill
+          sizes="(max-width: 1023px) 100vw, 66vw"
           className="object-cover transition-transform duration-500 group-hover:scale-105"
         />
 

@@ -22,7 +22,7 @@ export default function ArticleContent({ blocks }) {
   if (!blocks || !Array.isArray(blocks)) return null;
 
   return (
-    <div className="prose prose-lg max-w-none prose-gray leading-relaxed">
+    <div className="prose prose-lg max-w-none leading-relaxed">
       {blocks.map((block, index) => {
         if (!block || !block.type) return null;
 

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 
-export default function ArticleCard({ article }) {
+export default function ArticleCard({ article, sizes }) {
   return (
     <Link
       href={`/articles/${article.slug}`}
@@ -14,6 +14,9 @@ export default function ArticleCard({ article }) {
           src={article.image}
           alt={article.alt ?? ""}
           fill
+          sizes={
+            sizes ?? "(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw"
+          }
           className="object-cover transition-transform duration-500 group-hover:scale-105"
         />
       </div>

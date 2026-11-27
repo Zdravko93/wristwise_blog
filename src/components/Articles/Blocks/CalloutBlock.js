@@ -4,7 +4,13 @@ export default function CalloutBlock({ block }) {
   const styles = {
     tip: "border-green-800/60 bg-green-950/40",
     warning: "border-red-800/60 bg-red-950/40",
-    info: "border-blue-800/60 bg-blue-950/40",
+    info: "border-orange-800/60 bg-orange-950/20",
+  };
+
+  const titleColors = {
+    tip: "text-green-300",
+    warning: "text-red-300",
+    info: "text-orange-200",
   };
 
   return (
@@ -14,7 +20,11 @@ export default function CalloutBlock({ block }) {
       }`}
     >
       {title && (
-        <h3 className="mb-2 font-semibold text-neutral-100">{title}</h3>
+        <h3
+          className={`mb-2 font-semibold ${titleColors[variant] || titleColors.info}`}
+        >
+          {title}
+        </h3>
       )}
 
       {text && <p className="leading-7 text-neutral-300">{text}</p>}

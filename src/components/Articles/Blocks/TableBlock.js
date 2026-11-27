@@ -11,7 +11,7 @@ export default function TableBlock({ block }) {
             {headers.map((header, index) => (
               <th
                 key={index}
-                className="px-4 py-3 text-left text-sm font-semibold text-neutral-100"
+                className="border-b border-orange-800/30 px-4 py-3 text-left text-sm font-semibold text-orange-200"
               >
                 {header}
               </th>
