@@ -30,7 +30,7 @@ export default function BrandCard({ brand }) {
         </p>
 
         <span className="inline-block mt-3 text-xs text-orange-200 group-hover:text-orange-100 transition">
-          Explore →
+          Explore &rarr;
         </span>
       </div>
     </Link>

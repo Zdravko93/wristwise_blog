@@ -1,68 +1,70 @@
 import { notFound } from "next/navigation";
 import Image from "next/image";
 
-import brands from "@/data/brands";
-import articles from "@/data/articles";
+import getArticlesByBrand from "@/lib/brands/getArticlesByBrand";
 
-import getBrandBySlug from "@/lib/brands/getBrandBySlug";
-import getArticles from "@/lib/articles/getArticles";
-import getFeaturedArticleByBrand from "@/lib/articles/getFeaturedArticleByBrand";
-import groupArticlesByCategory from "@/lib/articles/groupArticlesByCategory";
+import ArticleCategorySection from "@/components/ArticleCategorySection";
 
-import ArticleCard from "@/components/cards/ArticleCard";
+export async function generateMetadata({ params }) {
+  const { slug } = await params;
+
+  const brand = getArticlesByBrand(slug);
+
+  if (!brand) {
+    return {};
+  }
+
+  return {
+    title: `${brand.name} Watches: Reviews & Articles`,
+    description: brand.summary,
+  };
+}
 
 export default async function BrandPage({ params }) {
   const { slug } = await params;
 
-  const brand = getBrandBySlug(brands, slug);
+  const brand = getArticlesByBrand(slug);
 
-  if (!brand) return notFound();
-
-  const brandArticles = getArticles(articles, {
-    type: "brand",
-    brand: brand.name,
-    limit: 12,
-  });
-
-  const featured = getFeaturedArticleByBrand(brandArticles, brand.name);
-
-  const grouped = groupArticlesByCategory(
-    brandArticles.filter((a) => a !== featured),
-  );
+  if (!brand) {
+    notFound();
+  }
 
   return (
-    <section className="container py-16">
-      {/* HEADER */}
-      <header className="mb-12">
-        <div className="flex items-center gap-4">
-          <div className="relative w-16 h-16 rounded-lg border border-zinc-800 overflow-hidden bg-zinc-950">
+    <main>
+      {/* BRAND INTRODUCTION */}
+      <section className="container pt-20 mb-16">
+        <div className="mt-20 grid gap-10 md:grid-cols-2 items-center">
+          {/* BRAND INFORMATION */}
+          <header className="max-w-xl">
+            <h1 className="text-4xl md:text-5xl font-semibold text-orange-200">
+              {brand.name} Watches
+            </h1>
+
+            <p className="mt-5 text-zinc-400 md:text-lg leading-relaxed">
+              {brand.summary}
+            </p>
+          </header>
+
+          {/* BRAND IMAGE */}
+          <div className="relative aspect-video overflow-hidden rounded-xl border border-zinc-800">
             <Image
-              src={brand.logo}
-              alt={brand.name}
+              src={brand.image}
+              alt={`${brand.name} watches`}
               fill
-              className="object-contain p-2"
+              priority
+              sizes="(max-width: 767px) 100vw, 50vw"
+              className="object-cover"
             />
           </div>
-
-          <div>
-            <h1 className="text-4xl font-semibold">{brand.name}</h1>
-            <p className="mt-2 text-zinc-400 max-w-2xl">{brand.description}</p>
-          </div>
         </div>
-      </header>
+      </section>
 
-      {/* ARTICLES */}
-      {brandArticles.length > 0 ? (
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {brandArticles.map((article) => (
-            <ArticleCard key={article.slug} article={article} />
-          ))}
-        </div>
-      ) : (
-        <p className="text-zinc-500">
-          No articles available for this brand yet.
-        </p>
-      )}
-    </section>
+      {/* BRAND ARTICLES */}
+      <ArticleCategorySection
+        title={`${brand.name} Articles`}
+        description={`Explore our ${brand.name} watch reviews, guides, and in-depth articles.`}
+        articles={brand.articles}
+      />
+    </main>
   );
 }

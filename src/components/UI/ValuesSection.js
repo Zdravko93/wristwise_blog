@@ -5,15 +5,15 @@ import { useEffect, useRef, useState } from "react";
 const values = [
   {
     title: "Transparency",
-    text: "No hidden agenda. No pretending that every watch is amazing. I'll try to separate facts from opinions and explain the reasoning behind recommendations.",
+    text: "No hidden agenda and no pretending that every watch is amazing. I'll aim to separate facts from opinions and explain the reasoning behind my recommendations.",
   },
   {
     title: "Trust",
-    text: "Trust isn't something I expect you to give me because I run a watch website. It's something I want to earn over time.",
+    text: "Trust isn't something I expect you to give me just because I run a watch website. It's something I want to earn through honest content, consistency, and accountability.",
   },
   {
     title: "Clarity",
-    text: "The watch world can get confusing quickly. When something is unclear, I'll try to make it clearer. When there's a problem, I'll try to solve it.",
+    text: "The watch world can get confusing quickly. I'll do my best to explain technical details, simplify complicated topics, and make useful information easier to understand.",
   },
 ];
 
@@ -21,7 +21,6 @@ export default function ValuesSection() {
   const sectionRef = useRef(null);
   const [visible, setVisible] = useState(false);
 
-  // Intersection Observer
   useEffect(() => {
     const observer = new IntersectionObserver(
       ([entry]) => {
@@ -30,7 +29,7 @@ export default function ValuesSection() {
           observer.disconnect();
         }
       },
-      { threshold: 0.5 },
+      { threshold: 0.4 },
     );
 
     if (sectionRef.current) {
@@ -42,9 +41,9 @@ export default function ValuesSection() {
 
   return (
     <section ref={sectionRef} className="border-t border-zinc-900">
-      <div className="mx-auto w-full max-w-6xl px-6 py-20 md:py-28">
+      <div className="container py-20 md:py-28">
         <div className="mx-auto max-w-3xl">
-          <p className="text-sm uppercase tracking-[0.25em] text-orange-200">
+          <p className="text-sm uppercase tracking-[0.25em] text-orange-200 mt-16">
             The principles
           </p>
 
