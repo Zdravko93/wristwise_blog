@@ -1,5 +1,4 @@
-import Link from "next/link";
-
+import ContactForm from "@/components/UI/ContactForm";
 import ClosingCTA from "../../components/UI/ClosingCTA";
 
 export const metadata = {
@@ -15,8 +14,8 @@ export default function ContactPage() {
       <section className="relative overflow-hidden">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(255,215,120,0.10),transparent_60%)]" />
 
-        <div className="relative z-10 mx-auto w-full max-w-6xl px-6 py-24 md:py-32">
-          <div className="max-w-3xl">
+        <div className="container relative z-10 pt-20 mb-16">
+          <header className="max-w-3xl mt-20 mb-14">
             <p className="mb-4 text-sm uppercase tracking-[0.3em] text-orange-200">
               Get in touch
             </p>
@@ -25,17 +24,17 @@ export default function ContactPage() {
               Have something to say?
             </h1>
 
-            <p className="mt-6 max-w-2xl text-lg leading-relaxed text-zinc-300">
+            <p className="mt-5 max-w-2xl text-zinc-300 md:text-lg leading-relaxed">
               Have a question, spotted something that doesn&apos;t look right,
               or just want to talk watches? I&apos;d like to hear from you.
             </p>
-          </div>
+          </header>
         </div>
       </section>
 
       {/* CONTACT CONTENT */}
-      <section className="border-t border-zinc-900">
-        <div className="mx-auto w-full max-w-6xl px-6 py-20 md:py-28">
+      <section className="border-t border-zinc-900 pt-16">
+        <div className="container py-20 md:py-28">
           <div className="grid gap-16 lg:grid-cols-[0.8fr_1.2fr]">
             {/* LEFT SIDE */}
             <div>
@@ -54,8 +53,9 @@ export default function ContactPage() {
                   </h3>
 
                   <p className="mt-2 leading-relaxed">
-                    Found an error, outdated information, or something that
-                    could be explained better? Let me know.
+                    Spotted an error, outdated information, or something that
+                    could be explained more clearly? I&apos;d appreciate you
+                    letting me know.
                   </p>
                 </div>
 
@@ -86,8 +86,8 @@ export default function ContactPage() {
                   </h3>
 
                   <p className="mt-2 leading-relaxed">
-                    That&apos;s fine too. Wristwise is being built from scratch,
-                    and I&apos;d like to know the people reading it.
+                    That&apos;s fine too. Wristwise is an independent project,
+                    and I&apos;d like to hear from the people reading it.
                   </p>
                 </div>
               </div>
@@ -102,93 +102,7 @@ export default function ContactPage() {
                   I&apos;ll do my best to read and respond when I can.
                 </p>
 
-                <form className="mt-8 space-y-6">
-                  {/* NAME */}
-                  <div>
-                    <label
-                      htmlFor="name"
-                      className="mb-2 block text-sm font-medium text-zinc-200"
-                    >
-                      Name
-                    </label>
-
-                    <input
-                      id="name"
-                      name="name"
-                      type="text"
-                      autoComplete="name"
-                      required
-                      className="w-full rounded-xl border border-zinc-700 bg-zinc-950 px-4 py-3 text-white outline-none transition placeholder:text-zinc-600 focus:border-orange-200"
-                      placeholder="Your name"
-                    />
-                  </div>
-
-                  {/* EMAIL */}
-                  <div>
-                    <label
-                      htmlFor="email"
-                      className="mb-2 block text-sm font-medium text-zinc-200"
-                    >
-                      Email
-                    </label>
-
-                    <input
-                      id="email"
-                      name="email"
-                      type="email"
-                      autoComplete="email"
-                      required
-                      className="w-full rounded-xl border border-zinc-700 bg-zinc-950 px-4 py-3 text-white outline-none transition placeholder:text-zinc-600 focus:border-orange-200"
-                      placeholder="you@example.com"
-                    />
-                  </div>
-
-                  {/* SUBJECT */}
-                  <div>
-                    <label
-                      htmlFor="subject"
-                      className="mb-2 block text-sm font-medium text-zinc-200"
-                    >
-                      Subject
-                    </label>
-
-                    <input
-                      id="subject"
-                      name="subject"
-                      type="text"
-                      required
-                      className="w-full rounded-xl border border-zinc-700 bg-zinc-950 px-4 py-3 text-white outline-none transition placeholder:text-zinc-600 focus:border-orange-200"
-                      placeholder="What would you like to talk about?"
-                    />
-                  </div>
-
-                  {/* MESSAGE */}
-                  <div>
-                    <label
-                      htmlFor="message"
-                      className="mb-2 block text-sm font-medium text-zinc-200"
-                    >
-                      Message
-                    </label>
-
-                    <textarea
-                      id="message"
-                      name="message"
-                      rows={7}
-                      required
-                      className="w-full resize-y rounded-xl border border-zinc-700 bg-zinc-950 px-4 py-3 text-white outline-none transition placeholder:text-zinc-600 focus:border-orange-200"
-                      placeholder="Write your message..."
-                    />
-                  </div>
-
-                  {/* SUBMIT */}
-                  <button
-                    type="submit"
-                    className="inline-flex w-full items-center justify-center rounded-full bg-orange-200 px-6 py-3 font-medium text-black transition hover:bg-orange-300 cursor-pointer"
-                  >
-                    Send message
-                  </button>
-                </form>
+                <ContactForm />
 
                 <p className="mt-6 text-xs leading-relaxed text-zinc-500">
                   Your message will only be used to respond to your enquiry. It
@@ -201,8 +115,8 @@ export default function ContactPage() {
       </section>
 
       {/* DIRECT EMAIL */}
-      <section className="bg-zinc-900/40">
-        <div className="mx-auto w-full max-w-6xl px-6 py-20 md:py-24">
+      <section className="bg-zinc-900/40 pt-16">
+        <div className="container py-20 md:py-24">
           <div className="mx-auto max-w-3xl text-center">
             <p className="text-sm uppercase tracking-[0.25em] text-orange-200">
               Prefer email?
@@ -218,7 +132,7 @@ export default function ContactPage() {
 
             <a
               href="mailto:hello@wristwise.com"
-              className="mt-8 inline-flex rounded-full border border-zinc-700 px-6 py-3 font-medium text-white transition hover:border-orange-200 hover:text-orange-200"
+              className="mt-8 inline-flex rounded-full border border-zinc-700 px-6 py-3 font-medium text-white transition hover:border-orange-200 hover:text-orange-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-200 focus-visible:ring-offset-2 focus-visible:ring-offset-zinc-950"
             >
               hello@wristwise.com
             </a>
