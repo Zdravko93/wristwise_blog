@@ -3,6 +3,18 @@
   border-bottom: 1px solid rgba(255, 255, 255, 0.06);
 }
 
+.navbarInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: block;
+  flex-shrink: 0;
+  transform: translateY(4px);
+}
+
 /* DESKTOP */
 
 .desktopNav {
