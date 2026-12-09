@@ -5,7 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const ActiveNavLink = forwardRef(function ActiveNavLink(
-  { href, children, className = "", ...props },
+  { href, children, className = "", onClick, ...props },
   ref,
 ) {
   const pathname = usePathname();
@@ -30,6 +30,13 @@ const ActiveNavLink = forwardRef(function ActiveNavLink(
       data-active={isActive ? "true" : "false"}
       aria-current={isExactMatch ? "page" : undefined}
       {...props}
+      onClick={(event) => {
+        onClick?.(event);
+
+        if (event.detail > 0) {
+          event.currentTarget.blur();
+        }
+      }}
     >
       {children}
     </Link>
