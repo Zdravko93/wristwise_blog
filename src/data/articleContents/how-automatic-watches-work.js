@@ -2,11 +2,11 @@ const howAutomaticWatchesWork = [
   {
     type: "heading",
     level: 2,
-    text: "How Does an Automatic Watch Actually Work?",
+    text: "How an Automatic Watch Works: The Basic Principle",
   },
   {
     type: "paragraph",
-    text: "There's something quite fascinating about an automatic watch. Unlike a quartz watch, which relies on a battery, an automatic watch keeps time using a collection of tiny mechanical parts working together. Even more interestingly, it can generate the energy it needs simply through the movement of your wrist. For many people, this is part of what makes mechanical watches so appealing. There's no battery to replace, no electronics hidden inside the case, just a carefully engineered mechanism that turns everyday movement into something surprisingly useful.",
+    text: "There's something quite fascinating about an automatic watch. Unlike a quartz watch, which relies on a battery, an automatic watch keeps time using a collection of tiny mechanical parts working together. Even more interestingly, it can convert the natural movement of your wrist into the energy it needs to keep running. For many people, this is part of what makes mechanical watches so appealing. There's no battery to replace, no electronic circuit regulating the timekeeping, just a carefully engineered mechanism that turns everyday movement into something surprisingly useful.",
   },
   {
     type: "paragraph",
@@ -50,7 +50,7 @@ const howAutomaticWatchesWork = [
   },
   {
     type: "paragraph",
-    text: "This is also why an automatic watch can continue running throughout the day without you having to think about winding it. As long as you're wearing it and moving around normally, the rotor helps keep the mainspring wound.",
+    text: "This is why an automatic watch can continue running throughout the day without you having to think about winding it. As you wear the watch and move around normally, the rotor helps replenish the energy stored in the mainspring. The amount of winding depends on how much you move your wrist and how efficiently the particular movement uses that motion.",
   },
   {
     type: "heading",
@@ -91,7 +91,7 @@ const howAutomaticWatchesWork = [
   },
   {
     type: "paragraph",
-    text: "The balance wheel is a small wheel that oscillates back and forth at a consistent rate. It works together with a tiny spring called the hairspring, which controls its movement. These regular oscillations determine the timing of the escapement's releases, helping the watch measure time accurately. This is one of the most important parts of a mechanical watch. While the rotor provides energy and the mainspring stores it, the balance wheel and escapement help determine how that energy is released over time. All of these components work together to produce the familiar movement of the seconds hand.",
+    text: "The balance wheel and hairspring work together as an oscillating system, regulating how frequently the escapement releases energy. This regular rhythm is what allows the watch to measure time consistently. While the rotor provides energy and the mainspring stores it, the balance wheel and escapement control how that energy is released. All these components work together to produce the familiar movement of the seconds hand.",
   },
   {
     type: "heading",
@@ -100,7 +100,7 @@ const howAutomaticWatchesWork = [
   },
   {
     type: "paragraph",
-    text: "One of the things that can surprise someone buying their first automatic watch is discovering that it eventually stops when left unworn. This is completely normal. If you're still deciding whether an automatic watch is the right choice for you, there are a few other things worth understanding before making your first purchase.",
+    text: "One of the things that can surprise someone buying their first automatic watch is discovering that it eventually stops when left unworn. This is completely normal.",
     links: [
       {
         text: "things worth understanding before making your first purchase",
@@ -119,7 +119,7 @@ const howAutomaticWatchesWork = [
   },
   {
     type: "paragraph",
-    text: "Yes, most modern automatic watches also support manual winding. This means you don't always have to rely on wrist movement to get the watch running. By turning the crown, you can wind the mainspring directly. It's particularly useful if you've left your watch unworn for a couple of days and its power reserve has run out. The exact winding procedure depends on the movement, but generally, you pull the crown out to its normal winding position (without pulling it into the time-setting position) and turn it gently.",
+    text: "Yes, most modern automatic watches also support manual winding. This means you don't always have to rely on wrist movement to get the watch running. By turning the crown, you can wind the mainspring directly. It's particularly useful if you've left your watch unworn for a couple of days and its power reserve has run out. On most watches, you simply turn the crown clockwise while it remains in its normal pushed-in position. If your watch has a screw-down crown, you'll need to unscrew it first. Always follow the manufacturer's instructions and avoid forcing the crown if you encounter resistance.",
   },
   {
     type: "paragraph",
@@ -179,7 +179,7 @@ const howAutomaticWatchesWork = [
   },
   {
     type: "paragraph",
-    text: "Because they rely on mechanical components, their timekeeping can be affected by several factors, including temperature, position, movement, and the condition of the watch. Even two watches using the same movement can perform slightly differently. For example, Seiko's 4R36 movement has a published accuracy specification of +45 to -35 seconds per day under its stated testing conditions. In actual use, individual examples can perform better or worse within that range.",
+    text: "Because they rely on mechanical components, their timekeeping can be affected by several factors, including temperature, position, movement, and the condition of the watch. Even two watches using the same movement can perform slightly differently. For example, Seiko's 4R36 movement has a published accuracy specification of +45 to -35 seconds per day under its stated testing conditions. However, this is a manufacturer specification rather than a guarantee of how every individual watch will perform. Some examples can keep time considerably more accurately in everyday use.",
   },
   {
     type: "paragraph",

@@ -1,5 +1,9 @@
 const fieldWatchStraps = [
   {
+    type: "paragraph",
+    text: "Choosing the right strap can make a bigger difference to a field watch than you might expect. Whether you prefer the classic appearance of leather, the practicality of nylon, or something more modern like silicone, the right strap can change both the look and feel of your watch. In this guide, I'll look at the most popular field watch strap materials, their advantages and disadvantages, and how to choose the right size for your watch.",
+  },
+  {
     type: "heading",
     level: 2,
     text: "Why Does the Strap Matter So Much on a Field Watch?",
@@ -81,7 +85,7 @@ const fieldWatchStraps = [
   },
   {
     type: "paragraph",
-    text: "Another interesting detail is that a traditional NATO strap passes underneath the watch case. This means the watch remains attached to your wrist even if one spring bar fails, provided the strap itself remains intact. It's a small but useful design feature.",
+    text: "Another interesting detail is that a traditional NATO strap passes underneath the watch case. This can help keep the watch attached to your wrist if one spring bar fails, provided the strap itself and the remaining attachment point stay secure. It's a small but useful design feature.",
   },
   {
     type: "paragraph",
@@ -210,7 +214,7 @@ const fieldWatchStraps = [
   },
   {
     type: "paragraph",
-    text: "Absolutely. In fact, this is one of the things I find most enjoyable about owning a watch with a standard strap width. You don't necessarily need to buy another watch every time you feel like changing things up. Sometimes, a different strap is enough to make an old favourite feel interesting again.",
+    text: "One of the biggest advantages of owning a watch with a standard strap width is how easily you can change its appearance. You don't need to buy another watch every time you want something different. Sometimes, simply changing the strap is enough to give an old favourite a completely new feel.",
   },
   {
     type: "paragraph",
@@ -251,14 +255,6 @@ const fieldWatchStraps = [
   },
   {
     type: "paragraph",
-    text: "One of the nicest things about owning a field watch is that you don't have to settle for just one look. A different strap can completely change the character of the watch, and experimenting with different materials and colours is an inexpensive way to make something you already own feel a little more personal. Leather is a great choice if you prefer a more traditional and refined appearance. NATO and canvas straps suit the rugged, military-inspired character of field watches, while silicone and rubber offer a more practical option for warmer weather and everyday activities.",
-  },
-  {
-    type: "paragraph",
-    text: "Personally, I've come to appreciate having a few different straps available for my Seiko SNZG15K1. I don't necessarily need to change them all the time, but it's nice knowing that I can give the watch a slightly different personality whenever I feel like it. Sometimes it's the small things that make owning a watch enjoyable.",
-  },
-  {
-    type: "paragraph",
     text: "If you're just getting started, my advice would be simple: don't overthink it. Find a strap that fits your watch properly, feels comfortable and looks good to you. You don't need an expensive leather strap or a collection of different NATO designs to enjoy the experience. And if you haven't settled on your first field watch yet, you can take a look at my experience with the Seiko 5 Sports SNZG15K1. It's the watch that got me interested in experimenting with different straps in the first place.",
     links: [
       {
@@ -266,6 +262,10 @@ const fieldWatchStraps = [
         href: "/articles/seiko-5-sports-snzg15k1-my-first-automatic-watch",
       },
     ],
+  },
+  {
+    type: "paragraph",
+    text: "Personally, I've come to appreciate having a few different straps available for my Seiko SNZG15K1. I don't necessarily need to change them all the time, but it's nice knowing that I can give the watch a slightly different personality whenever I feel like it. Sometimes it's the small things that make owning a watch enjoyable.",
   },
   {
     type: "paragraph",

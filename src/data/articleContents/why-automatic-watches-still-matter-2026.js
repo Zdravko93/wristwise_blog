@@ -17,7 +17,7 @@ const whyAutomaticWatchesStillMatterIn2026 = [
     type: "callout",
     variant: "tip",
     title: "The Key Insight",
-    text: "You don't choose an automatic watch because it's the most accurate way to tell time. You choose it because of what the experience of owning and wearing one means to you.",
+    text: "You don't buy an automatic watch because you need the most accurate way to tell time. You buy one because you enjoy the experience of owning it, wearing it, and understanding what's happening inside it.",
   },
 
   { type: "heading", text: "A Little Piece of Engineering on Your Wrist" },
@@ -59,7 +59,7 @@ const whyAutomaticWatchesStillMatterIn2026 = [
   },
   {
     type: "paragraph",
-    text: "The appeal of an automatic watch begins to make sense when you stop asking whether it is objectively better than every alternative and start asking what you want from the object you wear every day.",
+    text: "I think this is where automatic watches start to make sense. They're not necessarily better than quartz watches, but they offer something different. And if you enjoy that difference, the extra cost and maintenance might be worth it.",
   },
 
   { type: "heading", text: "A Watch Can Become Personal" },
@@ -95,7 +95,7 @@ const whyAutomaticWatchesStillMatterIn2026 = [
   },
   {
     type: "paragraph",
-    text: "The strongest argument for an automatic watch isn't that every automatic will outlast every quartz watch. It's that a good mechanical watch can be maintained, repaired, and enjoyed for many years, provided its owner is willing to look after it. Whether that commitment is worthwhile depends on the watch, its cost, and how much you value owning it.",
+    text: "I wouldn't say that an automatic watch will necessarily last longer than a quartz watch. That depends on the model and how well it's looked after. But a good mechanical watch can be serviced, repaired and kept running for decades. For someone who enjoys owning that kind of watch, that's a pretty good reason to choose one. Whether that commitment is worthwhile depends on the watch, its cost, and how much you value owning it.",
   },
 
   { type: "heading", text: "Automatic vs. Quartz vs. Manual-Wind" },
@@ -195,11 +195,11 @@ const whyAutomaticWatchesStillMatterIn2026 = [
   },
   {
     type: "paragraph",
-    text: "And that's why automatic watches still matter. Not because technology has failed to replace them. Technology has already given us better tools for keeping time. They matter because a tool can be useful and still be enjoyable, because an object can be practical and still have character, and because not everything we choose to own needs to be the most efficient option available.",
+    text: "I think that's the main reason automatic watches are still around. They're not the most practical choice, and they don't need to be. Some people simply enjoy wearing a mechanical watch, knowing how it works and taking care of it. There's nothing wrong with choosing something because you enjoy it, even when a cheaper and more practical alternative exists.",
   },
   {
     type: "paragraph",
-    text: "Sometimes, it's enough to appreciate how something works, how it feels to wear, and why you keep reaching for it every morning. A watch doesn't have to be the most rational purchase on paper to become a meaningful part of someone's life. And perhaps that's the most compelling reason mechanical watches have survived this long: they offer something that accuracy alone was never meant to measure.",
+    text: "Sometimes, you simply enjoy putting a particular watch on your wrist every morning. You like how it looks, how it feels, and maybe even the little mechanical details that make it work. It might not be the most practical purchase you've ever made, but that doesn't mean it was the wrong one. And I think that's a big part of why automatic watches are still popular today.",
   },
 ];
 

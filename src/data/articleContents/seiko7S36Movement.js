@@ -75,11 +75,11 @@ const seiko7S36Movement = [
   },
   {
     type: "paragraph",
-    text: "Manual winding allows you to wind a mechanical watch by turning its crown. This is particularly useful when an automatic watch has stopped after being left unworn for an extended period. With the 7S36, you cannot simply turn the crown to wind the mainspring. Instead, you need to get the movement running through wrist movement or another suitable starting method.",
+    text: "Manual winding allows you to wind a mechanical watch by turning its crown. This is particularly useful when an automatic watch has stopped after being left unworn for an extended period. With the 7S36, you cannot simply turn the crown to wind the mainspring. Instead, you need to get the movement running through wrist movement before its automatic winding system can build up sufficient power reserve.",
   },
   {
     type: "paragraph",
-    text: "In practical terms, this means that putting on a stopped watch requires a little more effort. You need to get it moving again and allow its automatic winding system to build up sufficient power reserve.",
+    text: "In practical terms, this means that putting on a stopped watch requires a little more effort. You'll need to wear it for a while before it builds up enough power to keep running reliably.",
   },
 
   {

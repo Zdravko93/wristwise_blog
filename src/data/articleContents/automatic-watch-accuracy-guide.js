@@ -58,6 +58,10 @@ const automaticWatchAccuracyGuide = [
     ],
   },
   {
+    type: "paragraph",
+    text: "For example, if your automatic watch consistently gains 10 seconds per day, you don't necessarily need to reset it every morning. After a week, it will be approximately 70 seconds ahead, which is still manageable for everyday use. Some owners simply correct the time occasionally, while others prefer to let the deviation accumulate until it becomes noticeable. There's no single correct approach; it largely comes down to personal preference.",
+  },
+  {
     type: "heading",
     level: 2,
     text: "Typical Accuracy Standards of Popular Automatic Movements",
@@ -83,7 +87,7 @@ const automaticWatchAccuracyGuide = [
   },
   {
     type: "paragraph",
-    text: "At the higher end, COSC-certified mechanical chronometers must achieve an average daily rate between -4 and +6 seconds during standardized testing. METAS Master Chronometer certification adds further requirements, including magnetic resistance and a daily precision range of 0 to +5 seconds. These certifications provide useful benchmarks, but they don't mean that every certified watch will maintain exactly the same rate in every real-world situation.",
+    text: "At the higher end, COSC-certified mechanical chronometers must achieve an average daily rate between -4 and +6 seconds during standardized testing. METAS Master Chronometer certification has even stricter requirements, including magnetic resistance and an average daily precision range of 0 to +5 seconds for the complete watch under its testing conditions. These certifications provide useful benchmarks, but they don't mean that every certified watch will maintain exactly the same rate in every real-world situation.",
   },
   {
     type: "heading",
@@ -110,7 +114,7 @@ const automaticWatchAccuracyGuide = [
   },
   {
     type: "paragraph",
-    text: "Magnetic fields can interfere with the hairspring, sometimes causing its coils to attract one another. This can make the balance wheel oscillate faster than intended, resulting in a watch that suddenly gains considerably more time than usual. Everyday sources include speakers, magnetic phone accessories, tablet covers, and bags with magnetic clasps. If your watch suddenly starts running several minutes fast per day, magnetism is one possible cause. A watchmaker can usually check for magnetism and correct it with a demagnetizer.",
+    text: "Magnetic fields can interfere with the hairspring, sometimes causing its coils to attract one another. This can make the balance wheel oscillate faster than intended, resulting in a watch that suddenly gains considerably more time than usual. Everyday sources include speakers, magnetic phone accessories, tablet covers, and bags with magnetic clasps. Some modern movements are designed with improved magnetic resistance, but conventional mechanical watches can still be affected. If your watch suddenly starts running several minutes fast per day, magnetism is one possible cause. A watchmaker can check for magnetism and, if necessary, correct it with a demagnetizer.",
   },
   {
     type: "heading",
@@ -156,7 +160,7 @@ const automaticWatchAccuracyGuide = [
   },
   {
     type: "paragraph",
-    text: "A timegrapher is a specialized instrument used by watchmakers to evaluate mechanical movements. It measures the sound of the escapement and displays information such as daily rate, amplitude, and beat error. Testing a watch in different positions can reveal variations that are difficult to identify through ordinary timekeeping checks. However, a timegrapher reading isn't a guarantee of real-world accuracy. The movement may behave differently when worn throughout the day, depending on its position and winding level.",
+    text: "A timegrapher is a specialized instrument used by watchmakers to evaluate mechanical movements. It analyzes the timing of the escapement's beats and displays information such as estimated daily rate, amplitude, and beat error. Testing a watch in different positions can reveal variations that are difficult to identify through ordinary timekeeping checks. However, a timegrapher reading isn't a guarantee of real-world accuracy. The movement may behave differently when worn throughout the day, depending on its position and winding level.",
   },
   {
     type: "heading",
@@ -165,7 +169,7 @@ const automaticWatchAccuracyGuide = [
   },
   {
     type: "paragraph",
-    text: "There are a few things you can try before taking your watch to a professional. First, experiment with different resting positions overnight. If your watch consistently gains time, you may find that leaving it dial-up or on its side helps offset some of that deviation. Keeping the watch properly wound and away from strong magnetic sources can also help maintain consistent performance. If it suddenly starts running much faster or slower, however, it's better to identify the cause rather than assume that a simple adjustment will fix it.",
+    text: "There are a few things you can try before taking your watch to a professional. First, experiment with different resting positions overnight. If your watch consistently gains time, you may find that leaving it dial-up or on its side helps offset some of that deviation. The effect depends on the particular movement, so it's worth testing different positions over several nights rather than assuming one position will always work. Keeping the watch properly wound and away from strong magnetic sources can also help maintain consistent performance. If it suddenly starts running much faster or slower, however, it's better to identify the cause rather than assume that a simple adjustment will fix it.",
   },
   {
     type: "paragraph",
@@ -210,6 +214,7 @@ const automaticWatchAccuracyGuide = [
       ],
     ],
   },
+
   {
     type: "paragraph",
     text: "If your watch is new and performs significantly outside its published specifications, contact the retailer or authorized service center while the warranty is valid. For an older watch that has suddenly become inaccurate, professional inspection is a sensible next step.",

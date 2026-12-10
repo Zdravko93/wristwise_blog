@@ -41,7 +41,7 @@ const waterResistanceExplained = [
   },
   {
     type: "paragraph",
-    text: "This is where things get a little confusing. When a watch is rated to 100 meters, the number refers to the pressure it can withstand under specified testing conditions. It doesn't mean that the manufacturer is recommending you take it swimming or diving at a depth of exactly 100 meters. Water-resistance testing is generally performed under controlled laboratory conditions, where the watch is subjected to a specific pressure. Real-world conditions are different, however. Moving your arm underwater, jumping into a swimming pool, or exposing your watch to strong water jets can create additional pressure and stress on its seals.",
+    text: "This is where things get a little confusing. When a watch is rated to 100 meters, the number refers to the pressure it can withstand under specified testing conditions. It doesn't mean that the manufacturer is recommending you take it swimming or diving at a depth of exactly 100 meters. Water-resistance testing is generally performed under controlled laboratory conditions, where the watch is subjected to a specific pressure. Real-world conditions are different, however. Water resistance is tested under controlled conditions, which don't perfectly replicate everyday use. Swimming movements, sudden impacts with the water, and changes in temperature can all introduce additional stresses that aren't represented by the rating alone.",
   },
   {
     type: "paragraph",
@@ -49,7 +49,7 @@ const waterResistanceExplained = [
   },
   {
     type: "paragraph",
-    text: "For everyday purposes, though, 100 meters of water resistance is a very useful specification. It generally makes a watch suitable for swimming and other recreational water activities, provided its seals are in good condition and the manufacturer's instructions allow it. If you're choosing your first automatic watch, water resistance is also one of the specifications worth paying attention to, alongside movement type, accuracy, and overall build quality.",
+    text: "A 100-meter water-resistance rating is often a good middle ground for an everyday watch. It offers more flexibility than basic splash resistance, making it suitable for swimming and recreational water activities when the watch is in good condition and the manufacturer permits such use. For someone looking for a versatile everyday watch, this level of water resistance is often more than sufficient.",
     links: [
       {
         text: "choosing your first automatic watch",
@@ -78,7 +78,7 @@ const waterResistanceExplained = [
       [
         "50 meters (5 ATM)",
         "Everyday water exposure",
-        "Light swimming, depending on manufacturer guidance",
+        "Light swimming, if permitted by the manufacturer",
       ],
       [
         "100 meters (10 ATM)",
@@ -118,12 +118,6 @@ const waterResistanceExplained = [
         text: "Seiko 5 Sports reviews",
         href: "/articles/seiko-5-sports-review",
       },
-    ],
-  },
-  {
-    type: "paragraph",
-    text: "I've also spent quite a bit of time wearing one of these watches myself. If you're interested in what it's actually like to live with a Seiko 5 Sports beyond the specifications on paper, you can read my hands-on review here.",
-    links: [
       {
         text: "hands-on review",
         href: "/articles/seiko-5-sports-snzg15k1-my-first-automatic-watch",

@@ -12,12 +12,12 @@ const seiko5Sports = [
 
   {
     type: "paragraph",
-    text: "Rather than focusing on a single style, the collection spans everything from understated black and blue sports watches to more colorful and distinctive combinations. This variety is a big part of its appeal: you can find a model that suits your taste without stepping away from the same familiar watch family.",
+    text: "One of the things I like about this collection is how different the individual models can look. Some are fairly understated, with simple black or blue dials, while others use more adventurous color combinations. So even if you like the general Seiko 5 Sports design, you have quite a few options to choose from.",
   },
 
   {
     type: "paragraph",
-    text: "In this guide, we'll look at three recognizable Seiko 5 Sports references: the SRPD55, SRPD51, and SRPD63. Each offers the same general mechanical foundation but a different visual personality, making them useful examples of what the collection has to offer.",
+    text: "I've picked three models for this review: the SRPD55, SRPD51, and SRPD63. They share much of the same hardware, but their different dial and bezel colors give each one a slightly different character.",
   },
 
   {
@@ -28,7 +28,7 @@ const seiko5Sports = [
 
   {
     type: "paragraph",
-    text: "The Seiko 5 Sports range includes many references, so there's no need to cover every variation to understand its appeal. These three models illustrate some of the collection's most recognizable design choices, from understated black styling to blue and green color combinations.",
+    text: "There are plenty of Seiko 5 Sports models available, but I don't want to turn this into a list of every reference Seiko has released. Instead, let's focus on three versions that show just how different the collection can look.",
   },
 
   {
@@ -47,7 +47,7 @@ const seiko5Sports = [
 
       {
         type: "paragraph",
-        text: "It uses Seiko's 4R36 automatic movement, which supports manual winding, hacking seconds, and a day-date display. The approximately 41-hour power reserve means it can run through much of a day away from the wrist, although it will stop if left unworn long enough. If you'd like to learn more about another of Seiko's automatic movements, you can also check out my guide to the Seiko 7S36 movement.",
+        text: "It uses Seiko's 4R36 automatic movement, which supports manual winding, hacking seconds, and a day-date display. Its approximately 41-hour power reserve means it can keep running for almost two days when fully wound, even when it's not being worn. If you'd like to learn more about another of Seiko's automatic movements, you can also check out my guide to the Seiko 7S36 movement.",
         links: [
           {
             text: "guide to the Seiko 7S36 movement",
@@ -63,7 +63,7 @@ const seiko5Sports = [
 
       {
         type: "paragraph",
-        text: "For someone looking for a versatile, black-dial automatic watch, the SRPD55 is a strong starting point in the Seiko 5 Sports family.",
+        text: "If you prefer a black dial and want something you can wear with just about anything, the SRPD55 is probably the easiest of these three to recommend.",
       },
     ],
 
@@ -125,7 +125,7 @@ const seiko5Sports = [
     blocks: [
       {
         type: "paragraph",
-        text: "The SRPD63 demonstrates how much personality a different color combination can bring to the Seiko 5 Sports design. Its green dial and bezel are paired with contrasting rose-gold accents, creating a more distinctive appearance than the black and blue versions.",
+        text: "The SRPD63 is probably the most distinctive-looking of these three models. Its green dial and bezel are paired with contrasting rose-gold accents, creating a more distinctive appearance than the black and blue versions.",
       },
 
       {
@@ -158,7 +158,7 @@ const seiko5Sports = [
 
   {
     type: "paragraph",
-    text: "Although these three references share a similar mechanical foundation, their different colors and styling make them suitable for slightly different preferences. The best choice depends less on technical differences and more on the look you prefer wearing every day.",
+    text: "These three models are mechanically very similar, so choosing between them is mostly a matter of personal preference. The biggest difference is how they look on the wrist, and that's probably what I'd focus on when deciding between them.",
   },
 
   {
@@ -181,7 +181,7 @@ const seiko5Sports = [
 
   {
     type: "paragraph",
-    text: "The SRPD55 is the most understated choice, the SRPD51 offers a familiar design with a little more color, and the SRPD63 is the most visually distinctive of the three. Since their core specifications are similar, choosing between them largely comes down to personal taste, fit, and price.",
+    text: "The SRPD55 is the most understated choice, the SRPD51 offers a familiar design with a little more color, and the SRPD63 is the most visually distinctive of the three. Since there's very little separating them mechanically, I'd choose based on which one I actually enjoyed looking at and wearing. Price and wrist fit would be the other things I'd consider.",
   },
 
   {
@@ -192,23 +192,23 @@ const seiko5Sports = [
 
   {
     type: "paragraph",
-    text: "A large part of the collection's appeal comes from its variety. The Seiko 5 Sports name covers a wide range of dial colors, bezel designs, bracelets, and straps, giving buyers plenty of ways to find a watch that suits their style.",
+    text: "One reason the Seiko 5 Sports collection has remained popular is the sheer number of variations available. You can find different dial colors, bezel designs, bracelets, and straps without having to look at an entirely different collection. That makes it relatively easy to find a version that suits your taste.",
   },
 
   {
     type: "paragraph",
     text: "The collection also offers an accessible introduction to mechanical watch ownership. Models such as the SRPD55, SRPD51, and SRPD63 use the 4R36 automatic movement, combining self-winding operation with manual winding, hacking seconds, and a day-date display. These features represent some practical differences compared with older Seiko automatic movements, such as the 7S36 movement, which lacks manual winding and hacking seconds.",
-    link: [
+    links: [
       {
         text: "7S36 movement",
-        href: "/article/seiko-7s36-movement-guide",
+        href: "/articles/seiko-7s36-movement-guide",
       },
     ],
   },
 
   {
     type: "paragraph",
-    text: "Practical features are another part of the appeal. The 100-meter water resistance on the models covered here makes them suitable for many everyday situations, including swimming and recreational water activities. However, water-resistance ratings can be a little misleading, and 100 metres doesn't necessarily mean what you might initially expect. If you're unsure what these ratings actually mean, I've explained everything in my guide to watch water resistance. The Hardlex crystal and familiar sports-watch construction are also designed for regular use. These are still everyday sports watches rather than professional dive watches, however, and their water-resistance rating should not be confused with a dedicated diving certification.",
+    text: "Practical features are another part of the appeal. The 100-meter water resistance makes these models suitable for everyday water exposure and recreational swimming, provided the watch is in good condition and its crown is properly secured. However, water-resistance ratings can be a little misleading, and 100 metres doesn't necessarily mean what you might initially expect. If you're unsure what these ratings actually mean, I've explained everything in my guide to watch water resistance. The Hardlex crystal and familiar sports-watch construction are also designed for regular use. These are still everyday sports watches rather than professional dive watches, however, and their water-resistance rating should not be confused with a dedicated diving certification.",
     links: [
       {
         text: "guide to watch water resistance",
@@ -219,14 +219,14 @@ const seiko5Sports = [
 
   {
     type: "paragraph",
-    text: "Finally, the Seiko 5 Sports collection gives buyers room to explore different styles without changing to an entirely different watch family. Someone who starts with a simple black model may later prefer a colorful dial or another design, while remaining within the same broad collection.",
+    text: "I also like that you can stay within the same collection if your tastes change. Maybe you start with a black SRPD55 and, a year later, find yourself wanting something with a bit more color. There are enough variations to make that possible without moving to a completely different watch.",
   },
 
   {
     type: "callout",
     variant: "tip",
     title: "Why I Like It",
-    text: "A broad choice of designs, practical automatic movements, and everyday specifications make Seiko 5 Sports an appealing starting point for mechanical-watch enthusiasts.",
+    text: "What I like most is that you get a familiar automatic movement and a lot of freedom to choose a design that suits your taste. They're not perfect watches, but there's something appealing about having so many options without having to move into a completely different collection.",
   },
 
   {
@@ -237,7 +237,7 @@ const seiko5Sports = [
 
   {
     type: "paragraph",
-    text: "Choosing between Seiko 5 Sports models is often more about fit and personal style than major differences in movement or functionality. The SRPD55, SRPD51, and SRPD63 offer similar core features, so a few practical considerations can help narrow the choice.",
+    text: "With these three models, the decision is fairly simple. They offer almost the same functionality, so I'd focus on how each one looks and feels on your wrist. Here are a few things I'd consider before making a decision.",
   },
 
   {
@@ -359,15 +359,9 @@ const seiko5Sports = [
     level: 2,
     text: "Final Thoughts",
   },
-
   {
     type: "paragraph",
-    text: "The Seiko 5 Sports collection remains an appealing option for anyone looking for an accessible automatic watch with practical features and plenty of stylistic choice. The SRPD55, SRPD51, and SRPD63 demonstrate how the same basic formula can produce watches with noticeably different personalities.",
-  },
-
-  {
-    type: "paragraph",
-    text: "If you prefer a versatile everyday design, the SRPD55 is a natural starting point. The SRPD51 offers a classic blue alternative, while the SRPD63 suits buyers who want something more distinctive. Rather than trying to cover every reference in the collection, these three models provide a useful introduction to what makes Seiko 5 Sports worth considering.  If you're interested in exploring alternatives from other brands and watch categories, take a look at my guide to the 10 best automatic watches under $500, where I've selected several other models worth considering.",
+    text: "Personally, I'd lean towards the SRPD55 if I wanted something versatile that would work with almost anything. The SRPD51 would be my choice if I wanted a little more color, while the SRPD63 is a good option for someone who prefers a more distinctive look. There are plenty of other Seiko 5 Sports models worth exploring, but these three are a good starting point if you're not familiar with the collection yet. If you're considering other brands as well, take a look at my guide to the 10 best automatic watches under $500, where I've included several alternatives worth considering.",
     links: [
       {
         text: "10 best automatic watches under $500",

@@ -77,7 +77,7 @@ const bestAutomaticWatchesUnder$500 = [
         "Citizen 8210",
         "Sapphire",
         "50 m",
-        "9.1 mm (integrated bracelet)",
+        "Integrated bracelet",
         "$300–400",
       ],
       [
@@ -359,11 +359,11 @@ const bestAutomaticWatchesUnder$500 = [
   },
   {
     type: "paragraph",
-    text: "Ultimately, choosing an automatic watch isn't necessarily about getting the most technically advanced or practical timepiece for your money. There's also something appealing about owning a mechanical watch and appreciating the engineering behind it. That's one of the reasons automatic watches still matter in 2026, even in a world where quartz watches and smartwatches offer plenty of practical advantages.",
+    text: "Ultimately, choosing an automatic watch isn't just about finding the most technically advanced or practical timepiece for your money. Part of the appeal lies in owning a mechanical watch, appreciating the engineering behind it, and enjoying the experience of wearing something powered by a traditional movement. That's one reason automatic watches continue to hold their place in 2026, even in a world where quartz watches and smartwatches offer plenty of practical advantages. If you'd like to explore this further, I've also written about why automatic watches still matter in 2026.",
     links: [
       {
         text: "automatic watches still matter in 2026",
-        href: "/articles/why-automatic-watches-still-matter-in-2026",
+        href: "/articles/why-automatic-watches-still-matter-2026",
       },
     ],
   },

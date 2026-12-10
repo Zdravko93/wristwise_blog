@@ -116,6 +116,11 @@ const quartzVsAutomaticWatches = [
   { type: "heading", level: 2, text: "Which Should You Choose?" },
   {
     type: "paragraph",
+    text: "You also don't necessarily have to choose one over the other. Many watch enthusiasts own both quartz and automatic watches, using each for different occasions. A quartz watch can be particularly convenient for travel or everyday activities, while an automatic watch can offer a more engaging experience when you have time to appreciate its mechanical character.",
+  },
+
+  {
+    type: "paragraph",
     text: "Choose quartz if you want an accurate, affordable, and low-maintenance watch. It is an excellent option for everyday wear, travel, sports, and situations where reliable timekeeping matters more than mechanical complexity. Solar quartz models are particularly convenient if you want to reduce battery replacements.",
   },
   {

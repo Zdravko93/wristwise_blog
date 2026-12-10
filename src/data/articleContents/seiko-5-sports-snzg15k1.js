@@ -228,7 +228,7 @@ const seiko5SportsSNZG15K1 = [
   },
   {
     type: "paragraph",
-    text: "For around the $170 (while the second-hand price I mentioned reflects what you can expect to pay for a used watch, a new one typically costs around $200–250, depending on the retailer and market) price point I paid, it gave me exactly what I was looking for: an automatic watch with a design I genuinely liked, enough personality to keep me interested, and enough versatility to wear it almost every day.",
+    text: "For the roughly $170 I paid for it second-hand, I think it gave me exactly what I was looking for: an automatic watch with a design I genuinely liked, enough personality to keep me interested, and enough versatility to wear it almost every day. A new one typically costs around $200–250, depending on the retailer and market.",
   },
   {
     type: "paragraph",
