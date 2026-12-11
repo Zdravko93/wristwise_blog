@@ -131,10 +131,10 @@ export default function ContactPage() {
             </p>
 
             <a
-              href="mailto:hello@wristwise.com"
+              href="mailto:wristwise@proton.me"
               className="mt-8 inline-flex rounded-full border border-zinc-700 px-6 py-3 font-medium text-white transition hover:border-orange-200 hover:text-orange-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-200 focus-visible:ring-offset-2 focus-visible:ring-offset-zinc-950"
             >
-              hello@wristwise.com
+              wristwise@proton.me
             </a>
           </div>
         </div>
