@@ -46,7 +46,7 @@ export default function Footer() {
           <h4 className="text-sm font-semibold">Resources</h4>
 
           <ul className="mt-3 space-y-2 text-sm text-gray-600">
-            <li>
+            {/* <li>
               <Link
                 href="/learn/watch-movements"
                 className="text-gray-600 transition-colors duration-200 hover:text-orange-200"
@@ -71,7 +71,7 @@ export default function Footer() {
               >
                 Watch Terminology
               </Link>
-            </li>
+            </li> */}
 
             <li>
               <Link
@@ -107,23 +107,14 @@ export default function Footer() {
               </Link>
             </li>
 
-            {/* <li>
+            <li>
               <Link
-                href="/privacy"
-                className="transition-colors hover:text-gray-900"
+                href="/privacy-policy"
+                className="text-gray-600 transition-colors duration-200 hover:text-orange-200"
               >
                 Privacy Policy
               </Link>
             </li>
-
-            <li>
-              <Link
-                href="/affiliate-disclosure"
-                className="transition-colors hover:text-gray-900"
-              >
-                Affiliate Disclosure
-              </Link>
-            </li> */}
           </ul>
         </div>
       </div>
