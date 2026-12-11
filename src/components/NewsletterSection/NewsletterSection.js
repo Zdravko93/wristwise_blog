@@ -47,7 +47,8 @@ export default function NewsletterSection() {
             Occasional emails. Unsubscribe anytime.
           </p> */}
           <p className="mt-6 text-sm text-zinc-500">
-            More watch knowledge, coming soon.
+            More watch knowledge, useful insights, and updates from Wristwise -
+            coming soon
           </p>
         </div>
       </div>
