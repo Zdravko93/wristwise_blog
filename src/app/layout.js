@@ -41,6 +41,11 @@ export const metadata = {
     "watch comparisons",
   ],
 
+  // Favicon
+  icons: {
+    icon: "/favicon.svg",
+  },
+
   openGraph: {
     siteName: siteConfig.name,
     type: "website",
