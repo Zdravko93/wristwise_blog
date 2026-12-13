@@ -50,6 +50,38 @@ const guideCollections = [
 
     articleSlugs: ["best-straps-for-field-watches"],
   },
+
+  {
+    title: "Dress Watches",
+    slug: "dress-watches",
+    group: "style",
+
+    description:
+      "Explore elegant dress watches, timeless designs, and practical advice for choosing the right watch for formal occasions.",
+
+    seo: {
+      title: "Dress Watches: Buying Guides",
+      description: "Discover dress watch buying guides, styles, and advice.",
+    },
+
+    articleSlugs: [],
+  },
+
+  {
+    title: "Dive Watches",
+    slug: "dive-watches",
+    group: "style",
+
+    description:
+      "Explore dive watches, their defining features, water resistance, and what to consider before choosing one.",
+
+    seo: {
+      title: "Dive Watches: Buying Guides",
+      description: "Discover dive watch buying guides, features, and advice.",
+    },
+
+    articleSlugs: [],
+  },
 ];
 
 export default guideCollections;
