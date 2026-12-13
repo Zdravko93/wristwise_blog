@@ -36,7 +36,7 @@ export default function Hero() {
           {/* Buttons */}
           <div className="mt-7 md:mt-8 flex flex-col min-[700px]:flex-row gap-3 sm:gap-4 items-stretch min-[700px]:items-center">
             <Link
-              href="/guides"
+              href="/buying-guides"
               className="inline-flex shrink-0 whitespace-nowrap justify-center items-center w-full min-[700px]:w-auto px-5 py-2.5 sm:px-6 sm:py-3 rounded-full bg-orange-200 text-black text-sm sm:text-base font-medium hover:bg-orange-300 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-200 focus-visible:ring-offset-2 focus-visible:ring-offset-zinc-950"
             >
               Explore Guides
