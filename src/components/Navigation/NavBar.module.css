@@ -12,7 +12,7 @@
 .logo {
   display: block;
   flex-shrink: 0;
-  transform: translateY(4px);
+  transform: translateY(-5px);
 }
 
 /* DESKTOP */
