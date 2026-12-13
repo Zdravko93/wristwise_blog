@@ -1,30 +1,30 @@
 import { notFound } from "next/navigation";
 
-import getArticlesByBrand from "@/lib/brands/getArticlesByBrand";
+import getArticlesByCollection from "@/lib/articles/getArticlesByCollection";
 
 import ArticleCategorySection from "@/components/ArticleCategorySection";
 
 export async function generateMetadata({ params }) {
   const { slug } = await params;
 
-  const brand = getArticlesByBrand(slug);
+  const collection = getArticlesByCollection(slug);
 
-  if (!brand) {
+  if (!collection) {
     return {};
   }
 
   return {
-    title: `${brand.name} Watches: Reviews & Articles`,
-    description: brand.summary,
+    title: collection.seo.title,
+    description: collection.seo.description,
   };
 }
 
-export default async function BrandPage({ params }) {
+export default async function BuyingGuideCollectionPage({ params }) {
   const { slug } = await params;
 
-  const brand = getArticlesByBrand(slug);
+  const collection = getArticlesByCollection(slug);
 
-  if (!brand) {
+  if (!collection) {
     notFound();
   }
 
@@ -33,20 +33,32 @@ export default async function BrandPage({ params }) {
       <section className="container pt-20 mb-16">
         <header className="max-w-3xl mt-20 mb-14">
           <h1 className="text-4xl md:text-5xl font-semibold text-orange-200">
-            {brand.name} Watches
+            {collection.title}
           </h1>
 
           <p className="mt-5 text-zinc-400 md:text-lg leading-relaxed">
-            {brand.summary}
+            {collection.description}
           </p>
         </header>
       </section>
 
-      <ArticleCategorySection
-        title={`${brand.name} Articles`}
-        description={`Explore our ${brand.name} watch reviews, guides, and in-depth articles.`}
-        articles={brand.articles}
-      />
+      {collection.articles.length > 0 ? (
+        <ArticleCategorySection
+          title={`${collection.title} Buying Guides`}
+          description={`Explore my buying guides about ${collection.title.toLowerCase()}.`}
+          articles={collection.articles}
+        />
+      ) : (
+        <section className="container mb-16">
+          <div className="inline-flex items-center gap-2 rounded-full border border-zinc-700 bg-zinc-900 px-4 py-2">
+            <span className="h-2 w-2 rounded-full bg-amber-400" />
+
+            <span className="text-sm text-zinc-300">
+              More guides coming soon
+            </span>
+          </div>
+        </section>
+      )}
     </main>
   );
 }
