@@ -43,6 +43,16 @@ export default async function BrandPage({ params }) {
             <p className="mt-5 text-zinc-400 md:text-lg leading-relaxed">
               {brand.summary}
             </p>
+
+            {brand.articles.length === 0 && (
+              <div className="mt-6 inline-flex items-center gap-2 rounded-full border border-zinc-700 bg-zinc-900 px-4 py-2">
+                <span className="h-2 w-2 rounded-full bg-amber-400" />
+
+                <span className="text-sm text-zinc-300">
+                  More content coming soon
+                </span>
+              </div>
+            )}
           </header>
 
           {/* BRAND IMAGE */}
