@@ -1,5 +1,8 @@
+import Image from "next/image";
 import Link from "next/link";
 import navigation from "@/data/navigation";
+
+import classes from "../Navigation/NavBar.module.css";
 
 export default function Footer() {
   return (
@@ -7,7 +10,16 @@ export default function Footer() {
       <div className="mx-auto grid max-w-5xl gap-10 px-4 sm:grid-cols-2 md:grid-cols-4">
         {/* Brand */}
         <div>
-          <h3 className="font-semibold">Wristwise</h3>
+          <Link href="/" aria-label="Wristwise homepage">
+            <Image
+              src="/wristwise_logotype.svg"
+              alt="Wristwise"
+              width={180}
+              height={50}
+              priority
+              className={classes.logo}
+            />
+          </Link>
           <p className="mt-2 max-w-xs text-sm text-gray-500">
             Honest watch reviews, guides, and advice - without the hype.
           </p>
