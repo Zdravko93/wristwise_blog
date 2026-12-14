@@ -72,7 +72,7 @@ export default function RootLayout({ children }) {
 
         <Footer />
 
-        <Analytics />
+        <Analytics debug />
       </body>
     </html>
   );
