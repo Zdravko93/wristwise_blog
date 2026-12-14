@@ -272,22 +272,22 @@ export default function PrivacyPolicy() {
               <p>
                 <strong>Email:</strong>{" "}
                 <a
-                  href="mailto:your-email@example.com"
+                  href="mailto:wristwise@proton.me"
                   className="underline underline-offset-4"
                 >
-                  your-email@example.com
+                  wristwise@proton.me
                 </a>
               </p>
 
               <p>
                 <strong>Website:</strong>{" "}
                 <a
-                  href="https://yourwebsite.com"
+                  href="/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="underline underline-offset-4"
                 >
-                  yourwebsite.com
+                  {/* wristwise@proton.me */} PLACEHOLDER
                 </a>
               </p>
             </address>

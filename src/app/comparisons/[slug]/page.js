@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import getArticlesByComparison from "@/lib/articles/getArticlesByComparison";
 
 import ArticleCategorySection from "@/components/ArticleCategorySection";
+import ComingSoonNotice from "@/components/UI/ComingSoonNotice";
 
 export async function generateMetadata({ params }) {
   const { slug } = await params;
@@ -51,18 +52,7 @@ export default async function ComparisonPage({ params }) {
           description={`Explore our in-depth ${comparison.title.toLowerCase()} comparison and analysis.`}
         />
       ) : (
-        <section className="container mb-20">
-          <div className="rounded-lg border border-zinc-800 p-8">
-            <h2 className="text-xl font-semibold text-orange-200">
-              Comparison coming soon
-            </h2>
-
-            <p className="mt-3 text-zinc-400 leading-relaxed">
-              I'm working on this comparison. Check back soon for a detailed
-              analysis.
-            </p>
-          </div>
-        </section>
+        <ComingSoonNotice text="content" />
       )}
     </main>
   );

@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import getArticlesByLearn from "@/lib/articles/getArticlesByLearn";
 
 import ArticleCategorySection from "@/components/ArticleCategorySection";
+import ComingSoonNotice from "@/components/UI/ComingSoonNotice";
 
 export async function generateMetadata({ params }) {
   const { slug } = await params;
@@ -51,18 +52,7 @@ export default async function LearnCollectionPage({ params }) {
           articles={collection.articles}
         />
       ) : (
-        <section className="container mb-20">
-          <div className="rounded-lg border border-zinc-800 p-8">
-            <h2 className="text-xl font-semibold text-orange-200">
-              Guides coming soon
-            </h2>
-
-            <p className="mt-3 text-zinc-400 leading-relaxed">
-              I'm working on new educational guides for this topic. Check back
-              soon for more information.
-            </p>
-          </div>
-        </section>
+        <ComingSoonNotice text="content" />
       )}
     </main>
   );
