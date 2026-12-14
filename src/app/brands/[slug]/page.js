@@ -45,7 +45,9 @@ export default async function BrandPage({ params }) {
               {brand.summary}
             </p>
 
-            {brand.articles.length === 0 && <ComingSoonNotice text="content" />}
+            {brand.articles.length === 0 && (
+              <ComingSoonNotice text="content" container={false} />
+            )}
           </header>
 
           {/* BRAND IMAGE */}
@@ -71,59 +73,3 @@ export default async function BrandPage({ params }) {
     </main>
   );
 }
-
-// import { notFound } from "next/navigation";
-
-// import getArticlesByCollection from "@/lib/articles/getArticlesByCollection";
-
-// import ArticleCategorySection from "@/components/ArticleCategorySection";
-
-// export async function generateMetadata({ params }) {
-//   const { slug } = await params;
-
-//   const collection = getArticlesByCollection(slug);
-
-//   if (!collection) {
-//     return {};
-//   }
-
-//   return {
-//     title: collection.seo.title,
-//     description: collection.seo.description,
-//   };
-// }
-
-// export default async function BuyingGuideCollectionPage({ params }) {
-//   const { slug } = await params;
-
-//   const collection = getArticlesByCollection(slug);
-
-//   console.log("SLUG:", slug);
-//   console.log("COLLECTION:", collection);
-
-//   if (!collection) {
-//     notFound();
-//   }
-
-//   return (
-//     <main>
-//       <section className="container pt-20 mb-16">
-//         <header className="max-w-3xl mt-20 mb-14">
-//           <h1 className="text-4xl md:text-5xl font-semibold text-orange-200">
-//             {collection.title}
-//           </h1>
-
-//           <p className="mt-5 text-zinc-400 md:text-lg leading-relaxed">
-//             {collection.description}
-//           </p>
-//         </header>
-//       </section>
-
-//       <ArticleCategorySection
-//         title={`${collection.title} Buying Guides`}
-//         description={`Explore my buying guides about ${collection.title.toLowerCase()}.`}
-//         articles={collection.articles}
-//       />
-//     </main>
-//   );
-// }
