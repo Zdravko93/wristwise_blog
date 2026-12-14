@@ -5,7 +5,7 @@ const siteConfig = {
 
   description: "Modern watch reviews, buying guides, and comparisons.",
 
-  url: "https://example.com",
+  url: "https://wristwisewatch.vercel.app/",
 
   author: "Wristwise Editorial",
 
