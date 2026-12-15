@@ -6,11 +6,14 @@ export default function ArticleHeader({
   publishedAt,
   readTime,
 }) {
-  const formattedDate = new Date(publishedAt).toLocaleDateString("en-US", {
-    year: "numeric",
-    month: "long",
-    day: "numeric",
-  });
+  const formattedDate = new Date(`${publishedAt}T12:00:00`).toLocaleDateString(
+    "en-US",
+    {
+      year: "numeric",
+      month: "long",
+      day: "numeric",
+    },
+  );
 
   return (
     <header className="mt-6 mb-12">

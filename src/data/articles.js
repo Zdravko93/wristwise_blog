@@ -30,6 +30,7 @@ const articles = [
       name: "Wristwise Editorial",
     },
     publishedAt: "2026-12-14",
+    readTime: "13 min read",
     blocks: seiko5SportsSNZG15K1,
   },
 
