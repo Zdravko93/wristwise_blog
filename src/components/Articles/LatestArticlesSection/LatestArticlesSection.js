@@ -9,7 +9,7 @@ import Pagination from "@/components/UI/Pagination";
 export default function LatestArticlesSection({
   articles = [],
   title = "Latest Articles",
-  description = "Stay up to date with our newest reviews, buying guides and watch insights.",
+  description = "Stay up to date with the newest reviews, buying guides and watch insights.",
 }) {
   const latest = getArticles(articles, {
     type: "latest",

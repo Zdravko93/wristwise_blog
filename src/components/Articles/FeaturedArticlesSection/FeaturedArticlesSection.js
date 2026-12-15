@@ -10,7 +10,7 @@ import usePagination from "@/hooks/usePagination";
 export default function FeaturedArticlesSection({
   articles = [],
   title = "Featured Articles",
-  description = "Start with our most useful watch guides and reviews.",
+  description = "Start with the most useful watch guides and reviews.",
 }) {
   const result = getFeaturedArticles(articles);
 
