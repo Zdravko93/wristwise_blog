@@ -11,7 +11,7 @@ export default function PrivacyPolicy() {
         <header className="mb-12">
           <h1 className="text-4xl font-bold tracking-tight">Privacy Policy</h1>
 
-          <p className="mt-3 text-sm">Last updated: December 11, 2026</p>
+          <p className="mt-3 text-sm">Last updated: December 14, 2026</p>
         </header>
 
         <div className="space-y-10 leading-7">
