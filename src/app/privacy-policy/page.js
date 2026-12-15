@@ -287,7 +287,7 @@ export default function PrivacyPolicy() {
                   rel="noopener noreferrer"
                   className="underline underline-offset-4"
                 >
-                  {/* wristwise@proton.me */} PLACEHOLDER
+                  wristwisewatch.vercel.app
                 </a>
               </p>
             </address>
