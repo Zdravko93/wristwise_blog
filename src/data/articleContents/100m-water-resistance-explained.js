@@ -112,7 +112,7 @@ const waterResistanceExplained = [
   },
   {
     type: "paragraph",
-    text: "For example, several Seiko 5 Sports models offer 100 metres of water resistance. It's one of the reasons they make such versatile everyday watches, combining a relatively accessible price with specifications that are practical for daily use. I've also taken a closer look at several models in my Seiko 5 Sports reviews, if you'd like to see how they compare in terms of design, features, and overall wearability.",
+    text: "For example, several Seiko 5 Sports models offer 100 meters of water resistance. It's one of the reasons they make such versatile everyday watches, combining a relatively accessible price with specifications that are practical for daily use. I've also taken a closer look at several models in my Seiko 5 Sports reviews, if you'd like to see how they compare in terms of design, features, and overall wearability.",
     links: [
       {
         text: "Seiko 5 Sports reviews",
@@ -156,7 +156,7 @@ const waterResistanceExplained = [
   },
   {
     type: "paragraph",
-    text: "The crown and case back can also become less secure over time, particularly if the watch has been dropped, damaged, or opened during a previous repair. This means that a watch which originally offered 100 metres of water resistance may no longer provide that same protection several years later.",
+    text: "The crown and case back can also become less secure over time, particularly if the watch has been dropped, damaged, or opened during a previous repair. This means that a watch which originally offered 100 meters of water resistance may no longer provide that same protection several years later.",
   },
   {
     type: "paragraph",
@@ -173,7 +173,7 @@ const waterResistanceExplained = [
   },
   {
     type: "paragraph",
-    text: "However, a screw-down crown doesn't automatically make a watch suitable for swimming or diving. The overall water resistance still depends on the construction of the entire case, the condition of its seals, and the manufacturer's specifications. Likewise, a watch without a screw-down crown can still offer 100 metres of water resistance. Some manufacturers achieve this through other case and crown sealing designs.",
+    text: "However, a screw-down crown doesn't automatically make a watch suitable for swimming or diving. The overall water resistance still depends on the construction of the entire case, the condition of its seals, and the manufacturer's specifications. Likewise, a watch without a screw-down crown can still offer 100 meters of water resistance. Some manufacturers achieve this through other case and crown sealing designs.",
   },
   {
     type: "paragraph",
@@ -212,11 +212,11 @@ const waterResistanceExplained = [
   },
   {
     type: "paragraph",
-    text: "Water resistance is one of those watch specifications that becomes much easier to understand once you look beyond the number printed on the dial or case back. A rating of 100 metres doesn't mean you can safely take your watch to a depth of 100 metres. Instead, it indicates that the watch has been designed and tested to withstand a particular level of water pressure under specified conditions.",
+    text: "Water resistance is one of those watch specifications that becomes much easier to understand once you look beyond the number printed on the dial or case back. A rating of 100 meters doesn't mean you can safely take your watch to a depth of 100 meters. Instead, it indicates that the watch has been designed and tested to withstand a particular level of water pressure under specified conditions.",
   },
   {
     type: "paragraph",
-    text: "For most people, a watch with 100 metres of water resistance offers more than enough protection for everyday wear, swimming, and recreational water activities. You don't necessarily need a professional dive watch just because you want something you can comfortably wear around water. Just remember that water resistance can deteriorate over time, and even a well-rated watch needs a little attention. Keep the crown properly secured, avoid unnecessary exposure to hot water and chemicals, and have the seals checked when appropriate.",
+    text: "For most people, a watch with 100 meters of water resistance offers more than enough protection for everyday wear, swimming, and recreational water activities. You don't necessarily need a professional dive watch just because you want something you can comfortably wear around water. Just remember that water resistance can deteriorate over time, and even a well-rated watch needs a little attention. Keep the crown properly secured, avoid unnecessary exposure to hot water and chemicals, and have the seals checked when appropriate.",
   },
   {
     type: "paragraph",
